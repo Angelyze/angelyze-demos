@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="hr"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hotel i restoran Santiny · demo AI asistenta · Angelyze</title>
+<style>
+:root{--c:#7a5a2f}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f4f4f2;color:#1d1d1b}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:8vh 7vw;background:linear-gradient(135deg,var(--c),#111 140%);color:#fff}
+.hero small{opacity:.8;letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+.hero h1{font-size:clamp(32px,6vw,64px);margin:.2em 0 .1em;line-height:1.05}
+.hero p{max-width:560px;font-size:18px;opacity:.9;line-height:1.5}
+.note{margin-top:28px;max-width:560px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.5}
+.badge{position:fixed;left:16px;bottom:16px;font-size:12px;background:#fff;color:#333;border-radius:999px;padding:6px 12px;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.badge a{color:inherit}
+#fab{position:fixed;right:20px;bottom:20px;width:62px;height:62px;border-radius:50%;border:0;background:var(--c);color:#fff;font-size:28px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+#box{position:fixed;right:20px;bottom:94px;width:min(380px,calc(100vw - 40px));height:min(560px,calc(100vh - 120px));background:#fff;border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.25);display:none;flex-direction:column;overflow:hidden}
+#box.open{display:flex}
+.hd{background:var(--c);color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center}
+.hd b{display:block}.hd span{font-size:12px;opacity:.85}
+.lang button{background:rgba(255,255,255,.2);border:0;color:#fff;border-radius:6px;padding:4px 8px;margin-left:4px;cursor:pointer;font-size:12px}
+.lang button.on{background:#fff;color:var(--c)}
+#log{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:8px;background:#fafaf8}
+.m{max-width:85%;padding:10px 12px;border-radius:14px;line-height:1.45;font-size:14px;white-space:pre-line}
+.b{background:#fff;border:1px solid #e6e6e2;align-self:flex-start;border-bottom-left-radius:4px}
+.u{background:var(--c);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:8px 12px;border-top:1px solid #eee}
+.chips button{border:1px solid var(--c);color:var(--c);background:#fff;border-radius:999px;padding:5px 10px;font-size:12px;cursor:pointer}
+form{display:flex;border-top:1px solid #eee}
+form input{flex:1;border:0;padding:14px;font-size:14px;outline:none}
+form button{border:0;background:var(--c);color:#fff;padding:0 18px;cursor:pointer;font-size:14px}
+</style></head><body>
+<section class="hero"><small>Demo za</small><h1>Hotel i restoran Santiny</h1><p>Hotel 4* s 24 sobe i restoran u Novakima, Sveta Nedelja, uz autocestu i nadomak Zagreba.</p>
+<div class="note">Ovo je probna verzija AI asistenta koju je Angelyze napravio samo za vas, s podacima s vaše javne web stranice. Kliknite na krug dolje desno i postavite pitanje kao gost. U pravoj verziji asistent radi na vašoj stranici 0–24, razumije slobodna pitanja na više jezika i šalje vam upite gostiju na mail.</div></section>
+<div class="badge">Demo: <a href="https://angelyze.org" target="_blank" rel="noopener">Angelyze</a> · info@angelyze.org</div>
+<button id="fab" aria-label="Otvori chat">💬</button>
+<div id="box" role="dialog" aria-label="Chat">
+<div class="hd"><div><b>Hotel i restoran Santiny</b><span id="st">Virtualni asistent · odgovara odmah</span></div><div class="lang"><button data-l="hr" class="on">HR</button><button data-l="en">EN</button></div></div>
+<div id="log"></div><div class="chips" id="chips"></div>
+<form id="f"><input id="q" autocomplete="off" placeholder="Napišite pitanje…"><button>➤</button></form></div>
+<script>
+const D={"slug": "santiny", "name": "Hotel i restoran Santiny", "color": "#7a5a2f", "sub": "Hotel 4* s 24 sobe i restoran u Novakima, Sveta Nedelja, uz autocestu i nadomak Zagreba.", "greet": {"hr": "Dobar dan! Ja sam virtualni asistent Hotela i restorana Santiny. Mogu vam pomoći oko soba, restorana, parkinga ili upita za proslavu. Što vas zanima?", "en": "Hello! I am the virtual assistant of Hotel & Restaurant Santiny. I can help with rooms, the restaurant, parking or a celebration enquiry. How can I help?"}, "chips": {"hr": ["Slobodne sobe?", "Radno vrijeme restorana", "Parking", "Proslava ili vjenčanje"], "en": ["Room availability", "Restaurant hours", "Parking", "Wedding or party"]}, "intents": [{"k": ["soba", "sobe", "smještaj", "nocenje", "noćenje", "rezerv", "slobod", "room", "book", "availability", "stay"], "hr": "Imamo 24 elegantno uređene sobe. Slobodne termine i cijene najbrže ćete vidjeti u online rezervaciji: santiny-hotel.book.rentl.io\n\nAko želite, mogu i proslijediti vaš upit recepciji.", "en": "We have 24 elegantly furnished rooms. The quickest way to see availability and prices is our online booking: santiny-hotel.book.rentl.io\n\nI can also pass your request to reception."}, {"k": ["restoran", "radno vrijeme", "otvoreno", "doručak", "dorucak", "ručak", "rucak", "večera", "vecera", "hours", "open", "breakfast", "lunch", "dinner"], "hr": "Doručak je od 6:30 do 10:00, a restoran radi od 10:00 do 21:00. Za radno vrijeme za blagdane nazovite nas na +385 1 8000 777.", "en": "Breakfast is served 6:30–10:00 and the restaurant is open 10:00–21:00. For holiday hours please call +385 1 8000 777."}, {"k": ["parking", "parkiral", "auto", "punjač", "punjac", "elektri", "charger", "car"], "hr": "Parking je besplatan i pod stalnim video nadzorom. Imamo i punionicu za električna vozila.", "en": "Parking is free and under 24/7 video surveillance. We also have an EV charging station."}, {"k": ["proslav", "vjenčanj", "vjencanj", "krštenj", "krstenj", "rođendan", "rodendan", "svečan", "svecan", "catering", "event", "wedding", "party", "celebrat"], "lead": true, "hr": "Rado organiziramo proslave i catering. Da vam pošaljemo ponudu, trebam par podataka: datum, otprilike broj gostiju i vrstu proslave.", "en": "We are happy to host celebrations and provide catering. To send you an offer, I need the date, approximate number of guests and type of event."}, {"k": ["adresa", "gdje", "lokacija", "kako doći", "kako doci", "address", "where", "location", "directions"], "hr": "Nalazimo se na adresi Dr. F. Tuđmana 5, Novaki, Sveta Nedelja, blizu autoceste i poslovne zone.", "en": "We are at Dr. F. Tuđmana 5, Novaki, Sveta Nedelja, close to the motorway and the business zone."}, {"k": ["kontakt", "telefon", "mail", "broj", "contact", "phone", "email"], "hr": "Telefon: +385 1 8000 777\nE-mail: info@santiny-hotel.com", "en": "Phone: +385 1 8000 777\nE-mail: info@santiny-hotel.com"}], "fallback": {"hr": "To pitanje najbolje je provjeriti s našom recepcijom.", "en": "Our reception can best answer that."}};let L='hr',lead=0,leadData={};
+const log=document.getElementById('log'),chips=document.getElementById('chips'),q=document.getElementById('q');
+const T={hr:{ph:'Napišite pitanje…',st:'Virtualni asistent · odgovara odmah',ask:'Rado ću proslijediti vaš upit. Kako se zovete?',ask2:'Hvala, {n}! Na koji broj ili e-mail vam se možemo javiti?',done:'Zabilježeno! Vaš upit je proslijeđen i javit ćemo vam se uskoro.\n\n(U demo verziji upit se ne šalje. U pravoj verziji stiže vam odmah na mail.)'},en:{ph:'Type your question…',st:'Virtual assistant · instant replies',ask:'I will happily pass your request on. What is your name?',ask2:'Thanks, {n}! What phone number or e-mail can we reach you at?',done:'Got it! Your request has been passed on and we will get back to you soon.\n\n(In this demo nothing is sent. In the real version it lands in your inbox right away.)'}};
+function add(t,c){const d=document.createElement('div');d.className='m '+c;d.textContent=t;log.appendChild(d);log.scrollTop=log.scrollHeight}
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d')}
+function setChips(){chips.innerHTML='';D.chips[L].forEach(c=>{const b=document.createElement('button');b.type='button';b.textContent=c;b.onclick=()=>send(c);chips.appendChild(b)})}
+function answer(s){const n=norm(s);
+ const en=(n.match(/\b(the|you|your|do|does|is|are|can|what|how|where|when|have|hi|hello|i|we|my|a|for|with|price)\b/g)||[]).length,hr=(n.match(/\b(je|li|da|ne|i|za|sa|s|imate|mogu|koliko|gdje|kada|kako|sto|bok|pozdrav|dobar|molim)\b/g)||[]).length;if(en>=2&&en>hr&&L!=='en'){L='en';syncLang()}else if(hr>=2&&hr>en&&L!=='hr'){L='hr';syncLang()}
+ let best=null,score=0;for(const it of D.intents){let s2=0;for(const k of it.k){const nk=norm(k).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');if(new RegExp('(^|[^a-z0-9])'+nk).test(n))s2+=k.length}if(s2>score){score=s2;best=it}}
+ if(lead&&!best){if(lead===1){leadData.n=s.trim().split(' ')[0];lead=2;return T[L].ask2.replace('{n}',leadData.n)}lead=0;return T[L].done}
+ if(lead&&best&&!best.lead)lead=0;
+ if(best){if(best.lead){lead=1;return best[L]+'\n\n'+T[L].ask}return best[L]}
+ lead=1;return D.fallback[L]+'\n\n'+T[L].ask}
+function send(s){if(!s.trim())return;add(s,'u');q.value='';setTimeout(()=>add(answer(s),'b'),350)}
+function syncLang(){document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===L));q.placeholder=T[L].ph;document.getElementById('st').textContent=T[L].st;setChips()}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{L=b.dataset.l;syncLang();add(D.greet[L],'b')});
+document.getElementById('fab').onclick=()=>{const bx=document.getElementById('box');bx.classList.toggle('open');if(!log.children.length)add(D.greet[L],'b');q.focus()};
+document.getElementById('f').onsubmit=e=>{e.preventDefault();send(q.value)};
+syncLang();
+</script></body></html>
