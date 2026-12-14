@@ -1,15 +1,6 @@
-# Pregledi linkova (WhatsApp, Facebook, LinkedIn...) smiju dohvatiti naslov i sliku
-User-agent: facebookexternalhit
-User-agent: Facebot
-User-agent: WhatsApp
-User-agent: LinkedInBot
-User-agent: Twitterbot
-User-agent: Slackbot-LinkExpanding
-User-agent: TelegramBot
-User-agent: Discordbot
-User-agent: Viber
+# Angelyze Demo hub: https://demo.angelyze.org/
+# Javna je samo naslovnica (HR i EN). Pojedinačni demoi su privatni i šalju noindex.
+User-agent: *
 Allow: /
 
-# Svi ostali (trazilice) ne
-User-agent: *
-Disallow: /
+Sitemap: https://demo.angelyze.org/sitemap.xml

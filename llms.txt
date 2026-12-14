@@ -1,0 +1,66 @@
+# Angelyze Demo
+
+> A free working preview of an AI assistant, website redesign, app prototype or branding, built on the business's real content and delivered through a private link. Angelyze is a digital agency (obrt) based in Samobor, Croatia, serving Croatia, the EU and worldwide.
+
+This site explains how Angelyze demos work. Individual demos are private, made for one business each, and are not listed or indexed.
+
+## Pages
+
+- [Demo hub, English](https://demo.angelyze.org/en/): demo types, process, pricing after the demo, FAQ
+- [Demo hub, Croatian](https://demo.angelyze.org/): ista stranica na hrvatskom
+- [Angelyze main site](https://angelyze.org/): all services
+- [Price list, Croatian](https://angelyze.org/cjenik.html): full public price list in EUR
+
+## Key facts
+
+- A demo is free and carries no commitment.
+- Demo types: AI assistant (chatbot) for enquiries, website redesign, app prototype, branding and visuals.
+- The preview is usually ready within 48 hours; enquiries are answered within one working day (Mon–Fri, 09:00–17:00 CET).
+- Meetings on Zoom or Google Meet, in English or Croatian.
+- Contact: info@angelyze.org, +385 98 645 482, Mali Lipovec 46, 10430 Samobor, Croatia.
+
+## Prices after the demo (EUR, price list dated 8 November 2026)
+
+- AI chatbot for an existing website: €49
+- Landing page: €129
+- Website, up to 5 pages: €199
+- Redesign of an existing website: €249
+- Online shop: €499
+- Logo: €149
+- Visual identity: €349
+- Web application: from €1,490
+- Hosting and maintenance: €19 / month
+
+## FAQ
+
+### What is an Angelyze demo?
+
+A demo is a working preview made for one business on its real content: an AI assistant, a new website homepage, an app prototype or a branding proposal. It opens in the browser through a private link, with nothing to install.
+
+### How much does a demo cost?
+
+The demo is free and comes with no commitment. You only pay if you decide to go ahead, at public prices: an AI chatbot for an existing website is €49, a website of up to 5 pages is €199 and a redesign of an existing website is €249.
+
+### How long does it take to make a demo?
+
+We usually send the preview within 48 hours of agreeing on it. We reply to enquiries within one working day, Monday to Friday, 9:00 to 17:00 Central European Time.
+
+### What do I need to prepare for a demo?
+
+Your website address or social media profile is enough. If you have no website, send a short description of what you offer, the prices you want to show and a few photos.
+
+### How does an AI assistant on a website work?
+
+An AI assistant is a chat window on your website that answers customer questions from your own texts, price list and opening hours. It works around the clock, in English and Croatian, and collects booking or quote requests so you can follow up with the customer.
+
+### Is my demo public?
+
+No. Demo pages are not listed on this page and are kept out of search engines. Only the business the demo was made for gets the link, and we remove it on request.
+
+### Do you work with businesses outside Croatia?
+
+Yes. Angelyze is based in Samobor, Croatia, and delivers digital services to clients across Croatia, the EU and worldwide. Meetings take place on Zoom or Google Meet, in English or Croatian.
+
+### How do I request a demo?
+
+Email info@angelyze.org with your website address and a short note on what you would like to see: an AI assistant, a redesign, a prototype or branding. You can also call +385 98 645 482.
