@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>DocArx · prijedlog nove naslovnice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b1b2b;--teal:#14b8a6;--teal2:#0d9488;--sky:#e8f6f5;--ink:#0f172a;--muted:#5b6b7c;--line:#e2e8f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:inherit}
+.ax-banner{background:#111;color:#ddd;font-size:12px;text-align:center;padding:6px 12px}.ax-banner a{color:#8fe3c8}
+header{position:sticky;top:0;z-index:5;background:rgba(11,27,43,.94);backdrop-filter:blur(8px);color:#fff}
+.nav{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px}
+.logo{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:24px;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,var(--teal),#38bdf8);display:inline-block;position:relative}
+.logo i:after{content:"";position:absolute;inset:8px 7px;border:2px solid #fff;border-radius:2px}
+.logo span{color:var(--teal)}
+.nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0;font-size:15px}
+.nav ul a{text-decoration:none;opacity:.85}.nav ul a:hover{opacity:1;color:var(--teal)}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:600;text-decoration:none;transition:.2s}
+.btn-teal{background:var(--teal);color:var(--navy)}.btn-teal:hover{background:#2dd4bf}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.35);color:#fff}.btn-ghost:hover{border-color:#fff}
+.hero{background:radial-gradient(1200px 500px at 80% -10%,#134e4a 0,transparent 60%),var(--navy);color:#fff}
+.hero .in{max-width:1180px;margin:auto;padding:90px 22px 100px;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.eyebrow{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--teal);font-weight:600}
+h1{font-family:"Space Grotesk",sans-serif;font-size:clamp(38px,5.6vw,66px);line-height:1.04;margin:14px 0 22px}
+h1 em{font-style:normal;color:var(--teal)}
+.lead{font-size:19px;color:#b6c4d3;max-width:540px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.panel{background:#0f2438;border:1px solid #1e3a52;border-radius:18px;padding:22px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.panel .bar{display:flex;gap:6px;margin-bottom:16px}.panel .bar b{width:10px;height:10px;border-radius:50%;background:#33506a}
+.search{background:#0b1b2b;border:1px solid #1e3a52;border-radius:10px;padding:11px 14px;color:#7f98ae;font-size:14px;margin-bottom:14px}
+.doc{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:10px;font-size:14px}
+.doc:nth-child(odd){background:rgba(255,255,255,.03)}
+.doc .f{width:30px;height:36px;border-radius:4px;background:#e2e8f0;flex:none;position:relative}
+.doc .f:after{content:"";position:absolute;top:0;right:0;border-left:9px solid #94a3b8;border-bottom:9px solid #94a3b8;border-top:9px solid #0f2438;border-right:9px solid #0f2438;width:0;height:0}
+.doc span{flex:1}.doc small{color:var(--teal);font-weight:600}
+section{padding:84px 22px}.wrap{max-width:1180px;margin:auto}
+h2{font-family:"Space Grotesk",sans-serif;font-size:clamp(30px,4vw,42px);margin:0 0 12px;line-height:1.15}
+.sub{color:var(--muted);max-width:660px;margin:0 0 42px;font-size:17px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{border:1px solid var(--line);border-radius:16px;padding:28px;transition:.25s;background:#fff}
+.card:hover{border-color:var(--teal);transform:translateY(-4px);box-shadow:0 18px 40px rgba(13,148,136,.1)}
+.ic{width:48px;height:48px;border-radius:12px;background:var(--sky);display:grid;place-items:center;font-size:23px;margin-bottom:18px}
+.card h3{margin:0 0 8px;font-size:19px;font-family:"Space Grotesk",sans-serif}.card p{margin:0;color:var(--muted);font-size:15px}
+.soft{background:var(--sky)}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.flow div{background:#fff;border-radius:16px;padding:26px;position:relative}
+.flow div:before{counter-increment:s;content:"0" counter(s);font-family:"Space Grotesk",sans-serif;font-size:40px;font-weight:700;color:var(--teal);display:block;line-height:1;margin-bottom:12px}
+.flow h3{margin:0 0 6px;font-size:18px}.flow p{margin:0;color:var(--muted);font-size:15px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.checks li{display:flex;gap:12px;align-items:flex-start}
+.checks li:before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;background:var(--teal);color:var(--navy);display:grid;place-items:center;font-weight:700;font-size:14px}
+.online{background:var(--navy);color:#fff;border-radius:24px;padding:46px}
+.online h2{color:#fff}.online p{color:#b6c4d3}
+.tag{display:inline-block;background:rgba(20,184,166,.15);color:var(--teal);border-radius:20px;padding:4px 12px;font-size:13px;font-weight:600;margin-bottom:14px}
+.ctaband{background:linear-gradient(135deg,var(--teal2),#0e7490);color:#fff;border-radius:24px;padding:50px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.ctaband h2{color:#fff;margin:0}.ctaband p{margin:8px 0 0;opacity:.9}
+.ctaband .btn{background:#fff;color:var(--navy)}
+footer{background:var(--navy);color:#9fb2c4;padding:46px 22px 30px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;margin:0 0 10px;font-family:"Space Grotesk",sans-serif}
+footer .copy{text-align:center;margin-top:34px;font-size:12px;opacity:.7}
+@media(max-width:900px){
+ .nav ul{display:none}.hero .in,.split{grid-template-columns:1fr}.grid4,.flow{grid-template-columns:1fr 1fr}
+ footer .wrap{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+ .grid4,.flow{grid-template-columns:1fr}section{padding:60px 18px}.hero .in{padding:60px 18px 70px}
+ .online,.ctaband{padding:30px 22px}.nav .btn{display:none}
+}
+</style>
+</head>
+<body>
+<div class="ax-banner">Prijedlog redizajna naslovnice · izradio <a href="https://angelyze.org" target="_blank" rel="noopener">Angelyze</a> · nije službena stranica</div>
+<header><div class="nav">
+ <div class="logo"><i></i>Doc<span>Arx</span></div>
+ <ul><li><a href="#usluge">Usluge</a></li><li><a href="#kako">Kako radi</a></li><li><a href="#online">DocArx Online</a></li><li><a href="#sigurnost">Sigurnost</a></li><li><a href="#kontakt">Kontakt</a></li></ul>
+ <a class="btn btn-teal" href="#kontakt">Zatražite ponudu</a>
+</div></header>
+
+<div class="hero"><div class="in">
+ <div>
+  <div class="eyebrow">Arhiviranje · Digitalizacija · Cloud</div>
+  <h1>Vaša arhiva. <em>Sigurna, sređena</em> i dostupna u sekundi.</h1>
+  <p class="lead">Preuzimamo pohranu, skeniranje i upravljanje vašim dokumentima, a vi ih pronalazite online, bilo kada i s bilo kojeg mjesta. Ured bez granica.</p>
+  <div class="cta"><a class="btn btn-teal" href="#kontakt">Besplatna procjena arhive</a><a class="btn btn-ghost" href="#online">Pogledajte DocArx Online</a></div>
+ </div>
+ <div class="panel" aria-hidden="true">
+  <div class="bar"><b></b><b></b><b></b></div>
+  <div class="search">🔍 Pretraži: „ugovor 2019“</div>
+  <div class="doc"><div class="f"></div><span>Ugovor o najmu · 2019.pdf</span><small>Pronađeno</small></div>
+  <div class="doc"><div class="f"></div><span>Ulazni računi · Q3 2019</span><small>Digitalizirano</small></div>
+  <div class="doc"><div class="f"></div><span>Kadrovska evidencija · kutija 214</span><small>U pohrani</small></div>
+  <div class="doc"><div class="f"></div><span>Projektna dokumentacija · 2019</span><small>Online</small></div>
+ </div>
+</div></div>
+
+<section id="usluge"><div class="wrap">
+ <h2>Sve što vašoj dokumentaciji treba, na jednom mjestu</h2>
+ <p class="sub">Od kutija u podrumu do pretraživog digitalnog arhiva. Odaberite jednu uslugu ili cijeli paket.</p>
+ <div class="grid4">
+  <div class="card"><div class="ic">📦</div><h3>Pohrana</h3><p>Fizička arhiva u našem prostoru. Oslobodite skupe uredske kvadrate, a dokumenti ostaju uredno popisani.</p></div>
+  <div class="card"><div class="ic">🖨️</div><h3>Digitalizacija</h3><p>Skeniranje i/ili mikrofilmiranje dokumentacije, s indeksiranjem kako biste sve brzo pronašli.</p></div>
+  <div class="card"><div class="ic">🗂️</div><h3>Upravljanje sadržajem</h3><p>Sređivanje, kategorizacija i vođenje arhive prema vašim pravilima i rokovima čuvanja.</p></div>
+  <div class="card"><div class="ic">☁️</div><h3>DocArx Online</h3><p>Cloud pristup vašim dokumentima 24/7. Pretraga, pregled i dijeljenje bez traženja po registratorima.</p></div>
+ </div>
+</div></section>
+
+<section id="kako" class="soft"><div class="wrap">
+ <h2>Kako radi</h2>
+ <p class="sub">Jednostavan proces u četiri koraka. Vi se bavite poslom, mi arhivom.</p>
+ <div class="flow">
+  <div><h3>Procjena</h3><p>Dolazimo k vama, pregledamo količinu i vrstu dokumentacije i predlažemo rješenje.</p></div>
+  <div><h3>Preuzimanje</h3><p>Dokumentaciju popisujemo i sigurno prevozimo u naš arhivski prostor.</p></div>
+  <div><h3>Obrada</h3><p>Sređujemo, skeniramo ili mikrofilmiramo prema dogovorenom paketu.</p></div>
+  <div><h3>Pristup</h3><p>Dokumente pregledavate online ili ih naručujete natrag kad god vam trebaju.</p></div>
+ </div>
+</div></section>
+
+<section id="online"><div class="wrap">
+ <div class="online split">
+  <div>
+   <span class="tag">Ured bez granica</span>
+   <h2>DocArx Online: arhiva u vašem pregledniku</h2>
+   <p>Sustav za upravljanje sadržajem u oblaku. Vaši zaposlenici pronalaze dokument u nekoliko sekundi, s ureda, od kuće ili s terena.</p>
+   <a class="btn btn-teal" href="#kontakt" style="margin-top:12px">Zatražite demo</a>
+  </div>
+  <ul class="checks" style="color:#dbe6f0">
+   <li>Pristup 24 sata dnevno, 7 dana u tjednu</li>
+   <li>Pretraga po nazivu, datumu i vrsti dokumenta</li>
+   <li>Kontrola tko smije vidjeti koje dokumente</li>
+   <li>Manje papira, manje prostora, manje traženja</li>
+  </ul>
+ </div>
+</div></section>
+
+<section id="sigurnost" class="soft"><div class="wrap split">
+ <div>
+  <h2>Sigurnost i zakonska regulativa</h2>
+  <p class="sub" style="margin-bottom:0">Arhivsko gradivo i poslovna dokumentacija imaju svoja pravila čuvanja. Pomažemo vam da ih poštujete bez dodatnog posla.</p>
+ </div>
+ <ul class="checks">
+  <li>Kontrolirani arhivski prostor i evidencija svakog preuzimanja</li>
+  <li>Usklađenost s propisima o čuvanju arhivskog i registraturnog gradiva</li>
+  <li>Praćenje rokova čuvanja i izlučivanja</li>
+  <li>Paketi prilagođeni veličini vaše tvrtke</li>
+ </ul>
+</div></section>
+
+<section id="kontakt"><div class="wrap">
+ <div class="ctaband">
+  <div><h2>Koliko prostora zauzima vaša arhiva?</h2><p>Javite se i dogovorite besplatnu procjenu.</p></div>
+  <a class="btn" href="mailto:info@docarx.hr">info@docarx.hr</a>
+ </div>
+</div></section>
+
+<footer><div class="wrap">
+ <div><div class="logo" style="color:#fff"><i></i>Doc<span>Arx</span></div><p>Pohrana, digitalizacija i upravljanje poslovnom dokumentacijom.</p></div>
+ <div><h4>Adresa</h4>A.G. Matoša 8<br>10410 Velika Gorica</div>
+ <div><h4>Kontakt</h4>T: 01 555 67 96<br><a href="mailto:info@docarx.hr">info@docarx.hr</a></div>
+</div><div class="copy">© 2026 DocArx d.o.o. · Prijedlog dizajna: Angelyze</div></footer>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ORBIT nekretnine · prijedlog nove naslovnice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c1c1c;--stone:#f4f1ec;--brass:#a8834b;--green:#23362e;--muted:#6b6b6b;--line:#e6e0d6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:inherit}
+.ax-banner{background:#111;color:#ddd;font-size:12px;text-align:center;padding:6px 12px}.ax-banner a{color:#8fe3c8}
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{max-width:1220px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:16px 22px;gap:20px}
+.logo{font-family:"Playfair Display",serif;font-weight:700;font-size:24px;letter-spacing:3px}
+.logo small{display:block;font-family:Manrope;font-size:10px;letter-spacing:4px;color:var(--brass);font-weight:600;margin-top:-4px}
+.nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0;font-size:14px;font-weight:600}
+.nav ul a{text-decoration:none}.nav ul a:hover{color:var(--brass)}
+.btn{display:inline-block;padding:13px 24px;border-radius:2px;font-weight:600;text-decoration:none;transition:.2s;font-size:14px;letter-spacing:.5px}
+.btn-dark{background:var(--green);color:#fff}.btn-dark:hover{background:#15231d}
+.btn-brass{background:var(--brass);color:#fff}.btn-brass:hover{background:#8d6c3b}
+.hero{position:relative;min-height:600px;display:flex;align-items:flex-end;color:#fff;
+ background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.6)),url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=70") center/cover,#3a3a3a}
+.hero .in{max-width:1220px;margin:auto;width:100%;padding:0 22px 50px}
+.eyebrow{font-size:12px;letter-spacing:4px;text-transform:uppercase;font-weight:700;color:#e9d3ac}
+h1{font-family:"Playfair Display",serif;font-size:clamp(38px,6vw,70px);line-height:1.05;margin:12px 0 26px;max-width:780px;font-weight:500}
+.searchbox{background:#fff;color:var(--ink);display:grid;grid-template-columns:repeat(4,1fr) auto;gap:0;max-width:980px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.searchbox div{padding:14px 18px;border-right:1px solid var(--line)}
+.searchbox label{display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);font-weight:700}
+.searchbox select{border:0;font:600 15px Manrope;background:none;padding:2px 0;width:100%;color:var(--ink)}
+.searchbox .btn{border-radius:0;display:flex;align-items:center;padding:0 30px}
+section{padding:84px 22px}.wrap{max-width:1220px;margin:auto}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:34px;flex-wrap:wrap}
+h2{font-family:"Playfair Display",serif;font-size:clamp(30px,4vw,44px);margin:0;font-weight:500;line-height:1.15}
+.sub{color:var(--muted);max-width:620px;margin:10px 0 0}
+.listings{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.l{background:#fff;border:1px solid var(--line);transition:.25s}
+.l:hover{box-shadow:0 22px 44px rgba(0,0,0,.09);transform:translateY(-4px)}
+.l .ph{height:220px;position:relative;background-size:cover;background-position:center}
+.l .ph span{position:absolute;left:14px;top:14px;background:var(--green);color:#fff;font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:5px 10px;font-weight:700}
+.l .b{padding:20px 22px 22px}
+.l h3{margin:0 0 6px;font-size:18px}
+.l .meta{display:flex;gap:16px;color:var(--muted);font-size:14px;margin-bottom:14px}
+.l .price{font-family:"Playfair Display",serif;font-size:26px;color:var(--brass)}
+.stone{background:var(--stone)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.svc div{border-top:2px solid var(--brass);padding-top:20px}
+.svc h3{font-family:"Playfair Display",serif;font-size:24px;margin:0 0 8px;font-weight:500}
+.svc p{margin:0;color:var(--muted)}
+.cities{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.city{height:260px;position:relative;display:flex;align-items:flex-end;padding:24px;color:#fff;background-size:cover;background-position:center}
+.city:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(0,0,0,.65))}
+.city h3{position:relative;font-family:"Playfair Display",serif;font-size:32px;margin:0;font-weight:500}
+.city p{position:relative;margin:0 0 0 auto;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+.sell{background:var(--green);color:#fff;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:56px}
+.sell h2{color:#fff}.sell p{color:#c8d3cd}
+footer{background:#151515;color:#aaa;padding:50px 22px 30px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;margin:0 0 10px;letter-spacing:2px;font-size:12px;text-transform:uppercase}
+footer .copy{text-align:center;margin-top:34px;font-size:12px;opacity:.7}
+@media(max-width:960px){
+ .nav ul{display:none}.listings,.svc,.cities{grid-template-columns:1fr 1fr}
+ .searchbox{grid-template-columns:1fr 1fr}.searchbox div{border-bottom:1px solid var(--line)}.searchbox .btn{grid-column:1/-1;justify-content:center;padding:16px}
+ .sell{grid-template-columns:1fr;padding:36px}footer .wrap{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+ .listings,.svc,.cities{grid-template-columns:1fr}section{padding:60px 18px}.hero{min-height:640px}
+ .nav .btn{display:none}.sell{padding:28px 22px}
+}
+</style>
+</head>
+<body>
+<div class="ax-banner">Prijedlog redizajna naslovnice · izradio <a href="https://angelyze.org" target="_blank" rel="noopener">Angelyze</a> · nije službena stranica · fotografije su ilustrativne</div>
+<header><div class="nav">
+ <div class="logo">ORBIT<small>NEKRETNINE</small></div>
+ <ul><li><a href="#ponuda">Prodaja</a></li><li><a href="#ponuda">Najam</a></li><li><a href="#usluge">Usluge</a></li><li><a href="#gradovi">Novogradnje</a></li><li><a href="#kontakt">Kontakt</a></li></ul>
+ <a class="btn btn-dark" href="#kontakt">Prodajte s nama</a>
+</div></header>
+
+<div class="hero"><div class="in">
+ <div class="eyebrow">Zagreb · Osijek · Jadran</div>
+ <h1>Pronađite dom koji vam odgovara, u srcu grada.</h1>
+ <form class="searchbox" onsubmit="return false">
+  <div><label>Vrsta</label><select><option>Stan</option><option>Kuća</option><option>Poslovni prostor</option><option>Zemljište</option></select></div>
+  <div><label>Transakcija</label><select><option>Prodaja</option><option>Najam</option></select></div>
+  <div><label>Lokacija</label><select><option>Zagreb · Centar</option><option>Zagreb</option><option>Osijek</option><option>Jadran</option></select></div>
+  <div><label>Cijena do</label><select><option>250.000 €</option><option>200.000 €</option><option>300.000 €</option><option>Bez ograničenja</option></select></div>
+  <button class="btn btn-brass" type="submit">Traži</button>
+ </form>
+</div></div>
+
+<section id="ponuda"><div class="wrap">
+ <div class="head"><div><h2>Izdvojeno iz ponude</h2><p class="sub">Stanovi u centru Zagreba, odabrani iz trenutne ponude.</p></div><a class="btn btn-dark" href="#ponuda">Sve nekretnine →</a></div>
+ <div class="listings">
+  <article class="l"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=60')"><span>Prodaja</span></div><div class="b"><h3>Centar, Palmotićeva · dvoetažni stan</h3><div class="meta"><span>120 m²</span><span>4-sobni</span></div><div class="price">270.000 €</div></div></article>
+  <article class="l"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=60')"><span>Prodaja</span></div><div class="b"><h3>Palmotićeva, kod Branimirove</h3><div class="meta"><span>98 m²</span><span>3-sobni</span></div><div class="price">210.000 €</div></div></article>
+  <article class="l"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=800&q=60')"><span>Prodaja</span></div><div class="b"><h3>Palmotićeva · 3. kat</h3><div class="meta"><span>105 m²</span></div><div class="price">230.000 €</div></div></article>
+  <article class="l"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=60')"><span>Prodaja</span></div><div class="b"><h3>Gornji grad, Mesnička</h3><div class="meta"><span>110 m²</span><span>3-sobni</span></div><div class="price">220.000 €</div></div></article>
+  <article class="l"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=60')"><span>Prodaja</span></div><div class="b"><h3>Klaićeva</h3><div class="meta"><span>90 m²</span></div><div class="price">180.000 €</div></div></article>
+  <article class="l"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=60')"><span>Prodaja</span></div><div class="b"><h3>Prilaz Gjure Deželića</h3><div class="meta"><span>120 m²</span></div><div class="price">202.000 €</div></div></article>
+ </div>
+</div></section>
+
+<section id="usluge" class="stone"><div class="wrap">
+ <div class="head"><div><h2>Kako vam pomažemo</h2><p class="sub">Bilo da kupujete, prodajete ili iznajmljujete, vodimo vas od prvog razgovora do primopredaje ključeva.</p></div></div>
+ <div class="svc">
+  <div><h3>Prodaja</h3><p>Procjena, fotografiranje i oglašavanje vaše nekretnine te vođenje kupaca do potpisa ugovora.</p></div>
+  <div><h3>Kupnja i najam</h3><p>Pronalazimo nekretnine koje odgovaraju vašim željama i budžetu, i provjeravamo dokumentaciju.</p></div>
+  <div><h3>Novogradnje i projekti</h3><p>Suradnja s investitorima na prodaji stanova u novim projektima.</p></div>
+ </div>
+</div></section>
+
+<section id="gradovi"><div class="wrap">
+ <div class="head"><div><h2>Gdje poslujemo</h2></div></div>
+ <div class="cities">
+  <div class="city" style="background:linear-gradient(135deg,#555,#23362e)"><h3>Zagreb</h3><p>Bogovićeva 5</p></div>
+  <div class="city" style="background:linear-gradient(135deg,#666,#23362e)"><h3>Osijek</h3></div>
+  <div class="city" style="background:linear-gradient(135deg,#4a6b80,#23362e)"><h3>Jadran</h3></div>
+ </div>
+</div></section>
+
+<section id="kontakt" style="padding-top:0"><div class="wrap">
+ <div class="sell">
+  <div><h2>Prodajete nekretninu?</h2><p>Javite nam se za procjenu i plan prodaje. Odgovaramo isti radni dan.</p></div>
+  <div><a class="btn btn-brass" href="mailto:orbit@orbit-nekretnine.hr">orbit@orbit-nekretnine.hr</a><p style="margin-top:14px">ili nazovite +385 1 3704 386</p></div>
+ </div>
+</div></section>
+
+<footer><div class="wrap">
+ <div><div class="logo" style="color:#fff">ORBIT<small>NEKRETNINE</small></div><p>Agencija za posredovanje u prometu nekretninama.</p></div>
+ <div><h4>Ured</h4>Bogovićeva 5<br>10000 Zagreb</div>
+ <div><h4>Kontakt</h4>+385 1 3704 386<br><a href="mailto:orbit@orbit-nekretnine.hr">orbit@orbit-nekretnine.hr</a></div>
+</div><div class="copy">© 2026 ORBIT nekretnine · Prijedlog dizajna: Angelyze</div></footer>
+</body>
+</html>
