@@ -1,2 +1,15 @@
+# Pregledi linkova (WhatsApp, Facebook, LinkedIn...) smiju dohvatiti naslov i sliku
+User-agent: facebookexternalhit
+User-agent: Facebot
+User-agent: WhatsApp
+User-agent: LinkedInBot
+User-agent: Twitterbot
+User-agent: Slackbot-LinkExpanding
+User-agent: TelegramBot
+User-agent: Discordbot
+User-agent: Viber
+Allow: /
+
+# Svi ostali (trazilice) ne
 User-agent: *
 Disallow: /
