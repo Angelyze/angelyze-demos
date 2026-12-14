@@ -1,6 +1,6 @@
 # Angelyze Demo
 
-> A free working preview of an AI assistant, website redesign, app prototype or branding, built on the business's real content and delivered through a private link. Angelyze is a digital agency (obrt) based in Samobor, Croatia, serving Croatia, the EU and worldwide.
+> A free working preview of an AI assistant, website redesign, app prototype, custom software, video or audio content or branding, built on the business's real content and delivered through a private link. Angelyze is a digital agency (obrt) based in Samobor, Croatia, serving Croatia, the EU and worldwide.
 
 This site explains how Angelyze demos work. Individual demos are private, made for one business each, and are not listed or indexed.
 
@@ -14,7 +14,7 @@ This site explains how Angelyze demos work. Individual demos are private, made f
 ## Key facts
 
 - A demo is free and carries no commitment.
-- Demo types: AI assistant (chatbot) for enquiries, website redesign, app prototype, branding and visuals.
+- Demo types: AI assistant (chatbot) for enquiries, website redesign, app prototype, custom software (internal tools, automations, integrations), video and audio content (promo video, jingle, background music, voice-over), branding and visuals.
 - The preview is usually ready within 48 hours; enquiries are answered within one working day (Mon–Fri, 09:00–17:00 CET).
 - Meetings on Zoom or Google Meet, in English or Croatian.
 - Contact: info@angelyze.org, +385 98 645 482, Mali Lipovec 46, 10430 Samobor, Croatia.
@@ -29,13 +29,16 @@ This site explains how Angelyze demos work. Individual demos are private, made f
 - Logo: €149
 - Visual identity: €349
 - Web application: from €1,490
+- Custom software and programming: €59 / hour
+- Video edit, up to 3 minutes: €149
+- Jingle or short music: €99
 - Hosting and maintenance: €19 / month
 
 ## FAQ
 
 ### What is an Angelyze demo?
 
-A demo is a working preview made for one business on its real content: an AI assistant, a new website homepage, an app prototype or a branding proposal. It opens in the browser through a private link, with nothing to install.
+A demo is a working preview made for one business on its real content: an AI assistant, a new website homepage, an app prototype, custom software, a video or audio sample or a branding proposal. It opens in the browser through a private link, with nothing to install.
 
 ### How much does a demo cost?
 
@@ -63,4 +66,4 @@ Yes. Angelyze is based in Samobor, Croatia, and delivers digital services to cli
 
 ### How do I request a demo?
 
-Email info@angelyze.org with your website address and a short note on what you would like to see: an AI assistant, a redesign, a prototype or branding. You can also call +385 98 645 482.
+Email info@angelyze.org with your website address and a short note on what you would like to see: an AI assistant, a redesign, a prototype, custom software, video or audio content, or branding. You can also call +385 98 645 482.
