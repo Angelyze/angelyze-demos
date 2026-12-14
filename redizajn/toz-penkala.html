@@ -4,143 +4,405 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>TOZ Penkala · prijedlog nove naslovnice</title>
-<meta name="description" content="Prijedlog nove naslovnice web stranice koji je Angelyze pripremio za TOZ Penkala.">
+<title>TOZ Penkala · prijedlog redizajna (Angelyze)</title>
+<meta name="description" content="Prijedlog nove naslovnice za TOZ Penkala: proizvodni program, garniture Penkala, individualizacija pribora i povijest od 1906.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#0f0a1e">
+<meta name="theme-color" content="#1d2a4a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Angelyze">
 <meta property="og:locale" content="hr_HR">
-<meta property="og:title" content="TOZ Penkala · prijedlog nove naslovnice">
-<meta property="og:description" content="Prijedlog nove naslovnice web stranice koji je Angelyze pripremio za TOZ Penkala.">
+<meta property="og:title" content="TOZ Penkala · prijedlog redizajna">
+<meta property="og:description" content="Prijedlog nove naslovnice za TOZ Penkala: proizvodni program, garniture Penkala, individualizacija pribora i povijest od 1906.">
 <meta property="og:url" content="https://demo.angelyze.org/redizajn/toz-penkala">
 <meta property="og:image" content="https://demo.angelyze.org/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#14213d;--paper:#f7f2e8;--red:#c1272d;--gold:#b8893b;--muted:#5d6475}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>.axb{position:relative;z-index:60;background:#15161b;color:#d9dae0;font:500 13px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;padding:9px 16px;text-align:center;letter-spacing:0}
+.axb img{display:inline-block;width:16px;height:16px;vertical-align:-3px;margin-right:7px;border-radius:3px}
+.axb a{color:#fff;font-weight:700;text-decoration:underline;text-decoration-color:#e8261c;text-underline-offset:3px}
+.axb a:focus-visible{outline:2px solid #e8261c;outline-offset:2px}
+.demo-note{display:none;margin-top:14px;padding:12px 14px;border-radius:8px;font-size:14px;line-height:1.5}
+.demo-note.on{display:block}
+
+:root{
+ --ink:#1d2a4a;--ink-2:#2c3b61;--paper:#fdfdfb;--rule:#cfdcee;--margin:#e7a3a6;
+ --red:#c8102e;--red-d:#9f0c24;--brass:#a8834a;--brass-l:#d8bd8a;--kraft:#e3cfac;--graphite:#4a4f5c;
+ --serif:"Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;--sans:"Instrument Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans)}
+img{max-width:100%;display:block}
 a{color:inherit}
-.ax-banner{background:#111;color:#ddd;font-size:12px;text-align:center;padding:6px 12px}.ax-banner a{color:#8fe3c8}
-header{position:sticky;top:0;z-index:5;background:rgba(247,242,232,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e4dccb}
-.nav{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px}
-.logo{font-family:Fraunces,serif;font-weight:700;font-size:22px;letter-spacing:.5px}.logo span{color:var(--red)}
-.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:15px;font-weight:500}
-.nav ul a{text-decoration:none}.nav ul a:hover{color:var(--red)}
-.lang{font-size:13px;border:1px solid #cfc5b0;border-radius:20px;padding:4px 10px}
-.btn{display:inline-block;padding:14px 26px;border-radius:40px;font-weight:600;text-decoration:none;transition:.2s}
-.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:#9e1d22}
-.btn-line{border:1.5px solid var(--ink)}.btn-line:hover{background:var(--ink);color:#fff}
-.hero{max-width:1180px;margin:auto;padding:80px 22px 60px;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
-.eyebrow{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600}
-h1{font-family:Fraunces,serif;font-size:clamp(40px,6vw,72px);line-height:1.02;margin:14px 0 22px}
-h1 em{color:var(--red);font-style:normal}
-.lead{font-size:19px;color:var(--muted);max-width:520px}
-.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
-.pencils{position:relative;height:420px}
-.pencil{position:absolute;left:50%;width:46px;height:380px;border-radius:6px 6px 0 0;transform-origin:bottom center;box-shadow:0 20px 40px rgba(20,33,61,.18)}
-.pencil:after{content:"";position:absolute;bottom:-56px;left:0;border-left:23px solid transparent;border-right:23px solid transparent;border-top:56px solid #e8c9a0}
-.pencil:before{content:"";position:absolute;bottom:-56px;left:17px;border-left:6px solid transparent;border-right:6px solid transparent;border-top:15px solid var(--ink);transform:translateY(41px)}
-.p1{background:linear-gradient(90deg,#a81f24,#c1272d 50%,#a81f24);transform:translateX(-120px) rotate(-14deg)}
-.p2{background:linear-gradient(90deg,#0f1a33,#14213d 50%,#0f1a33);transform:translateX(-23px) rotate(0)}
-.p3{background:linear-gradient(90deg,#9d7330,#b8893b 50%,#9d7330);transform:translateX(74px) rotate(14deg)}
-.stamp{position:absolute;right:0;top:10px;width:132px;height:132px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;text-align:center;font-family:Fraunces,serif;font-size:14px;line-height:1.2;background:var(--paper);transform:rotate(-8deg)}
-.stamp b{display:block;font-size:34px;color:var(--red)}
-section{padding:80px 22px}.wrap{max-width:1180px;margin:auto}
-h2{font-family:Fraunces,serif;font-size:clamp(30px,4vw,44px);margin:0 0 12px}
-.sub{color:var(--muted);max-width:640px;margin:0 0 40px}
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.card{background:#fff;border-radius:18px;padding:28px;border:1px solid #ebe3d2;transition:.25s}
-.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(20,33,61,.08)}
-.card .ic{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font-size:24px;margin-bottom:18px}
-.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:15px}
-.card a{display:inline-block;margin-top:14px;font-weight:600;color:var(--red);text-decoration:none;font-size:14px}
-.dark{background:var(--ink);color:#f2ecdf}.dark .sub{color:#b9bfcc}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-.steps{display:grid;gap:16px}
-.step{display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.06);border-radius:14px;padding:18px}
-.step b{flex:none;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center}
-.timeline{border-left:2px solid var(--gold);padding-left:26px;display:grid;gap:26px}
-.timeline div{position:relative}.timeline div:before{content:"";position:absolute;left:-33px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--red)}
-.timeline strong{font-family:Fraunces,serif;font-size:26px;display:block}
-.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.contact .card h3{font-size:16px;text-transform:uppercase;letter-spacing:1.5px;color:var(--gold)}
-footer{padding:30px 22px;text-align:center;font-size:13px;color:var(--muted);border-top:1px solid #e4dccb}
-.menu-btn{display:none;background:none;border:0;font-size:26px}
-@media(max-width:900px){.hero,.split{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr}.pencils{height:340px;transform:scale(.8)}.nav ul,.lang{display:none}.menu-btn{display:block}.hero{padding-top:40px}}
-@media(max-width:560px){.grid4{grid-template-columns:1fr}section{padding:56px 18px}}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 12px}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(253,253,251,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid #e9edf3}
+.top .wrap{display:flex;align-items:center;gap:28px;height:74px}
+.brand{color:var(--red);display:flex;align-items:center;text-decoration:none}
+.logo-svg{height:34px;width:auto}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+nav.main a{text-decoration:none;font-weight:500;font-size:15.5px;padding:6px 0;background:linear-gradient(var(--red),var(--red)) 0 100%/0 2px no-repeat;transition:background-size .25s}
+nav.main a:hover{background-size:100% 2px}
+.lang{display:flex;font-size:13px;font-weight:600;border:1px solid #d6dbe4;border-radius:99px;overflow:hidden}
+.lang span{padding:4px 10px}.lang span:first-child{background:var(--ink);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 15.5px/1 var(--sans);padding:15px 24px;border-radius:999px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn:active{transform:translateY(1px)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-d)}
+.btn-ink{border-color:var(--ink);color:var(--ink);background:transparent}.btn-ink:hover{background:var(--ink);color:#fff}
+.btn-sm{padding:11px 18px;font-size:14.5px}
+.menu-btn{display:none;margin-left:auto;background:none;border:1.5px solid var(--ink);border-radius:999px;padding:9px 16px;font:600 14px var(--sans);color:var(--ink)}
+
+/* hero: exercise-book page */
+.hero{position:relative;overflow:hidden;
+ background:
+  linear-gradient(90deg,transparent calc(var(--m) - 1px),var(--margin) calc(var(--m) - 1px),var(--margin) calc(var(--m) + 1px),transparent calc(var(--m) + 1px)),
+  repeating-linear-gradient(180deg,transparent 0 35px,var(--rule) 35px 36px);
+ --m:max(56px,calc((100vw - 1200px)/2 + 10px));
+ border-bottom:1px solid #e3e8ef}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;min-height:min(78vh,700px);padding-top:72px;padding-bottom:72px}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(42px,4.9vw,68px);line-height:1.06;letter-spacing:-.015em;margin:0 0 26px;font-optical-sizing:auto}
+.hero h1 .thin{font-weight:400;font-style:italic}
+.hero .lead{font-size:clamp(17px,1.5vw,19.5px);max-width:34em;color:var(--ink-2);margin:0 0 34px;line-height:1.65}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.notes{display:flex;gap:34px;flex-wrap:wrap;margin-top:46px;padding-top:4px}
+.notes div{min-width:120px}
+.notes b{display:block;font-family:var(--serif);font-size:34px;font-weight:600;line-height:1;color:var(--red)}
+.notes span{font-size:14.5px;color:var(--graphite)}
+
+.writing{position:relative;aspect-ratio:1/1;max-width:540px;justify-self:end;width:100%}
+.writing svg.sig{position:absolute;left:4%;top:14%;width:86%;color:var(--ink);overflow:visible}
+.sig path{fill:currentColor;fill-opacity:0;stroke:currentColor;stroke-width:1.4;stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:write 2.6s cubic-bezier(.6,.1,.3,1) .35s forwards,ink .8s ease 2.5s forwards}
+@keyframes write{to{stroke-dashoffset:0}}
+@keyframes ink{to{fill-opacity:1;stroke-width:.2}}
+.writing .pen{position:absolute;width:118%;max-width:none;left:-6%;top:52%;transform:rotate(-14deg);mix-blend-mode:multiply}
+.writing .tag{position:absolute;right:2%;bottom:6%;font-size:13.5px;color:var(--graphite);text-align:right;line-height:1.45}
+.writing .tag em{font-family:var(--serif);font-size:19px;color:var(--ink);font-style:italic;display:block}
+@media (prefers-reduced-motion:reduce){.sig path{animation:none;fill-opacity:1;stroke-width:0}}
+
+/* sections */
+section{padding:clamp(72px,9vw,124px) 0}
+.h2{font-family:var(--serif);font-weight:500;font-size:clamp(34px,4.4vw,58px);line-height:1.06;letter-spacing:-.01em;margin:0 0 18px}
+.intro{max-width:40em;color:var(--ink-2);font-size:18px;margin:0 0 48px}
+.split-head{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap;margin-bottom:46px}
+.split-head .intro{margin:0}
+
+/* program grid */
+.program{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto;gap:18px}
+.tile{position:relative;border-radius:18px;padding:30px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;min-height:280px}
+.tile:hover .more{text-decoration:underline;text-underline-offset:4px}
+.tile h3{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.1;margin:0 0 10px}
+.tile p{margin:0 0 14px;font-size:15.5px}
+.tile ul{list-style:none;margin:auto 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.tile li{font-size:13px;padding:5px 10px;border-radius:99px;background:rgba(255,255,255,.55)}
+.tile .more{margin-top:18px;font-weight:600;font-size:14.5px;display:inline-flex;gap:8px;align-items:center}
+.t-penkala{grid-row:span 2;background:var(--ink);color:#eef1f8}
+.t-penkala li{background:rgba(255,255,255,.09)}
+.t-penkala .script{color:var(--brass-l);width:100%;margin:auto 0 26px;opacity:.95}
+.t-penkala .script svg{width:100%;height:auto;display:block}
+.t-penkala .since{font-family:var(--serif);font-style:italic;font-size:19px;color:#c3c9d8;margin:-14px 0 24px}
+.t-skola{background:var(--kraft)}
+.t-skola .bojice{position:absolute;right:-18px;top:-10px;width:46%;mix-blend-mode:multiply;transform:rotate(6deg)}
+.t-skola h3,.t-skola p{max-width:60%}
+.t-ured{background:#e9eef6}
+.t-blister{background:#f5e2e3}
+.t-indiv{grid-column:span 2;background:var(--red);color:#fff;display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:center}
+.t-indiv p{color:#ffe3e6}
+.pencil{position:relative;height:46px;width:100%;filter:drop-shadow(0 14px 14px rgba(70,0,10,.35));transform:rotate(-6deg)}
+.pencil .body{position:absolute;left:13%;right:9%;top:0;bottom:0;background:linear-gradient(180deg,#24335a 0 33%,#1d2a4a 33% 66%,#16213c 66%);display:flex;align-items:center;justify-content:center;font:600 15px/1 var(--sans);letter-spacing:.14em;color:#e9d3a6}
+.pencil .tip{position:absolute;left:0;width:13.2%;top:0;bottom:0;background:linear-gradient(90deg,#2d2d2d 0 22%,#e9c99c 22%);clip-path:polygon(0 50%,100% 0,100% 100%)}
+.pencil .end{position:absolute;right:0;width:9.2%;top:0;bottom:0;background:linear-gradient(90deg,#c9ccd3 0 45%,#f2a0a8 45%);border-radius:0 8px 8px 0}
+
+.brands{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:baseline;margin-top:52px;padding-top:28px;border-top:1px solid #e3e8ef}
+.brands span{font-family:var(--serif);font-size:26px;color:var(--ink-2)}
+.brands small{font-size:14px;color:var(--graphite);margin-right:8px;font-family:var(--sans)}
+
+/* premium */
+.premium{background:var(--ink);color:#e9ecf4;position:relative;overflow:hidden}
+.premium .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.premium .h2{color:#fff}
+.premium .intro{color:#c3c9d8}
+.premium .gold{background:#fff;border-radius:20px;padding:26px 10px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.lines{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin:8px 0 34px}
+.lines div{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.lines b{font-family:var(--serif);font-size:24px;font-weight:500;color:var(--brass-l)}
+.lines span{display:block;font-size:14px;color:#aeb6c9}
+.premium .btn-ink{border-color:#fff;color:#fff}.premium .btn-ink:hover{background:#fff;color:var(--ink)}
+
+/* individualizacija steps */
+.indiv{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.steps{list-style:none;counter-reset:s;margin:0 0 34px;padding:0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:48px 1fr;gap:16px;padding:18px 0;border-top:1px solid #e3e8ef}
+.steps li::before{content:counter(s);font-family:var(--serif);font-size:30px;color:var(--red);line-height:1}
+.steps b{display:block;font-size:17.5px;margin-bottom:2px}
+.steps span{color:var(--graphite);font-size:15.5px}
+.pencils-card{background:#fff;border-radius:20px;padding:22px;border:1.5px solid #e3e8ef;transform:rotate(-2deg)}
+.pencils-card img{mix-blend-mode:multiply}
+.pencils-card figcaption{font-size:13.5px;color:var(--graphite);margin-top:10px;padding:0 6px}
+
+/* history */
+.history{background:
+  repeating-linear-gradient(180deg,transparent 0 35px,var(--rule) 35px 36px),var(--paper);border-top:1px solid #e3e8ef;border-bottom:1px solid #e3e8ef}
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative}
+.timeline::before{content:"";position:absolute;left:0;right:0;top:15px;height:2px;background:var(--ink)}
+.timeline li{position:relative;padding:44px 22px 0 0}
+.timeline li::before{content:"";position:absolute;top:8px;left:0;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--red)}
+.timeline b{font-family:var(--serif);font-size:40px;font-weight:600;line-height:1;display:block;margin-bottom:10px}
+.timeline span{font-size:15px;color:var(--ink-2);display:block;max-width:22ch}
+.archive{display:grid;grid-template-columns:.62fr 1.3fr 1fr;gap:22px;margin-top:64px}
+.archive figure{margin:0;display:flex;flex-direction:column}
+.archive img{border-radius:14px;width:100%;height:260px;object-fit:cover}
+.archive .kar img{height:200px;object-fit:contain;margin:auto 0;border-radius:0}
+.archive figcaption{font-size:13.5px;color:var(--graphite);margin-top:10px}
+.kar{background:#fff;border-radius:14px;padding:18px 18px 14px;border:1.5px solid #e3e8ef;height:100%}
+.kar img{mix-blend-mode:multiply}
+
+/* groups + export */
+.groups{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.cols{columns:2;column-gap:36px;margin:0;padding:0;list-style:none}
+.cols li{break-inside:avoid;padding:11px 0;border-bottom:1px solid #e3e8ef;font-size:16px}
+.export{background:#f1f4f9;border-radius:20px;padding:34px}
+.export h3{font-family:var(--serif);font-weight:500;font-size:30px;margin:0 0 8px}
+.export p{margin:0 0 22px;color:var(--ink-2)}
+.flags{display:flex;flex-wrap:wrap;gap:10px}
+.flags span{background:#fff;border-radius:99px;padding:8px 16px;font-weight:600;font-size:14.5px}
+
+/* contact */
+.contact{background:#0f1830;color:#e6e9f2}
+.contact .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:64px}
+.contact .h2{color:#fff}
+.addr{display:grid;grid-template-columns:1fr 1fr;gap:26px 30px;margin-top:34px}
+.addr h3{font-size:13.5px;font-weight:600;color:var(--brass-l);margin:0 0 6px;letter-spacing:.02em}
+.addr p{margin:0;font-size:15.5px;color:#cfd5e4}
+.addr a{color:#fff}
+form.card{background:#fff;color:var(--ink);border-radius:20px;padding:34px}
+form.card h3{font-family:var(--serif);font-size:28px;font-weight:500;margin:0 0 20px}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:14px}
+input,select,textarea{display:block;width:100%;margin-top:6px;font:400 16px var(--sans);color:var(--ink);padding:12px 14px;border:1.5px solid #d7dde7;border-radius:10px;background:#fbfcfe}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(29,42,74,.15)}
+textarea{min-height:110px;resize:vertical}
+.demo-note{background:#eef6ee;color:#1f4d2b}
+footer{background:#0b1226;color:#9aa3b8;font-size:14px;padding:34px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer .logo-svg{height:26px;color:#fff;opacity:.85}
+
+@media (max-width:1020px){
+ nav.main,.top .lang,.top .btn{display:none}
+ .menu-btn{display:block}
+ nav.main.open{display:block;position:absolute;left:0;right:0;top:74px;background:var(--paper);border-bottom:1px solid #e3e8ef;padding:10px 28px 22px}
+ nav.main.open ul{flex-direction:column;gap:0}
+ nav.main.open a{display:block;padding:14px 0;font-size:18px;border-bottom:1px solid #eef1f5;background:none}
+ .hero .wrap{grid-template-columns:1fr;min-height:0;padding-top:48px;gap:10px}
+ .writing{justify-self:center;max-width:460px;aspect-ratio:1.25/1;order:-1}
+ .writing .tag{display:none}
+ .program{grid-template-columns:1fr 1fr}.t-penkala{grid-row:auto;grid-column:span 2}.t-indiv{grid-column:span 2}
+ .premium .wrap,.indiv,.groups,.contact .wrap{grid-template-columns:1fr;gap:44px}
+ .timeline{grid-template-columns:1fr;padding-left:6px}
+ .timeline::before{left:13px;right:auto;top:0;bottom:0;width:2px;height:auto}
+ .timeline li{padding:0 0 28px 48px}.timeline li::before{left:5px;top:6px}
+ .timeline b{font-size:32px}
+ .archive{grid-template-columns:1fr 1fr}.archive figure:nth-child(2){grid-column:span 2;order:-1}.archive img{height:200px}.archive .kar img{height:150px}
+}
+@media (max-width:620px){
+ body{font-size:16px}.wrap{padding:0 20px}
+ .hero{--m:22px}
+ .hero .wrap{padding-left:34px}
+ .notes{gap:22px}.notes b{font-size:28px}
+ .program{grid-template-columns:1fr}.t-penkala,.t-indiv{grid-column:auto}
+ .t-indiv{grid-template-columns:1fr}
+ .t-skola h3,.t-skola p{max-width:none}.t-skola .bojice{position:static;width:60%;margin:-6px 0 10px auto;transform:rotate(4deg)}
+ .lines{grid-template-columns:1fr}
+ .cols{columns:1}
+ .addr,.f-row{grid-template-columns:1fr}
+ form.card{padding:24px}
+ .pencils-card{transform:none}
+}
 </style>
 </head>
 <body>
-<div class="ax-banner">Prijedlog redizajna naslovnice · izradio <a href="https://angelyze.org" target="_blank" rel="noopener">Angelyze</a> · nije službena stranica</div>
-<header><div class="nav">
-<div class="logo">TOZ <span>Penkala</span></div>
-<ul><li><a href="#program">Proizvodi</a></li><li><a href="#individualizacija">Za tvrtke</a></li><li><a href="#povijest">Povijest</a></li><li><a href="#kontakt">Kontakt</a></li></ul>
-<span class="lang">HR · EN</span><button class="menu-btn" aria-label="Izbornik">☰</button>
+<div class="axb" role="note"><img src="/favicon-32.png" alt="">Prijedlog redizajna koji je izradio <a href="https://angelyze.org" target="_blank" rel="noopener">Angelyze</a>. Ovo nije službena stranica tvrtke TOZ Penkala.</div>
+
+<a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+<header class="top"><div class="wrap">
+ <a class="brand" href="#" aria-label="TOZ Penkala, naslovna"><svg class="logo-svg" viewBox="0 0 640 128" role="img" aria-label="TOZ Penkala"><path fill="currentColor" fill-rule="evenodd" d="M30.0 121.2C13.3 108.8 6.0 97.1 6.0 82.7C6.0 70.7 10.4 61.7 21.2 51.4C29.5 43.5 40.1 36.4 51.0 31.4C62.2 26.2 72.2 22.4 80.5 20.0C93.3 16.3 101.1 14.4 108.0 13.1C111.6 12.4 116.5 11.5 119.0 11.0C152.4 4.6 204.5 4.1 245.0 9.9C265.1 12.8 289.5 19.0 288.8 21.1C288.0 23.2 278.6 32.0 277.5 31.6C276.2 31.2 266.3 28.7 258.5 27.0C254.8 26.2 250.0 25.4 234.0 23.1C217.9 20.7 185.3 19.7 163.8 20.9C152.1 21.6 139.6 22.5 136.0 23.1C116.3 25.9 110.1 27.1 96.0 30.7C78.6 35.2 74.2 36.7 61.4 42.5C44.4 50.3 33.0 59.4 26.5 70.3C22.6 77.0 22.5 86.2 26.3 93.6C29.5 100.0 37.0 107.5 45.7 113.2C52.6 117.7 65.0 124.0 66.9 124.0C67.5 124.0 68.0 124.5 68.0 125.0C68.0 125.6 62.1 126.0 52.2 126.0L36.5 126.0L30.0 121.2ZM81.5 123.6C77.1 119.2 77.2 117.0 83.0 99.6C86.0 90.7 88.6 83.1 88.9 82.6C90.5 79.4 96.8 59.5 96.4 58.8C96.1 58.4 91.6 58.0 86.4 58.0L76.8 58.0L77.5 54.8C78.3 50.7 80.0 45.0 81.0 43.0C81.5 41.9 84.2 41.4 92.0 41.0C99.8 40.6 102.5 40.1 103.0 39.0C103.4 38.2 104.5 35.8 105.4 33.7L107.0 29.9L116.3 30.2C126.5 30.5 125.8 29.8 124.8 38.0L124.5 40.5L212.3 41.0L300.2 41.5L302.6 44.3C305.3 47.5 305.7 51.2 303.6 55.2C302.3 57.6 291.2 68.7 260.2 98.8C255.7 103.2 252.0 107.3 252.0 107.9C252.0 108.7 257.4 109.0 270.0 109.0L288.0 109.0L288.0 111.8C288.0 113.3 287.1 117.0 286.1 120.0L284.3 125.5L253.9 125.8C233.4 125.9 222.6 125.7 220.8 124.9C219.4 124.3 217.6 122.5 217.0 120.9C216.0 118.5 216.1 117.4 218.0 113.5C219.2 111.0 221.3 108.2 222.6 107.1C224.6 105.5 229.7 101.0 244.6 87.5C248.0 84.4 262.9 71.0 268.5 66.0C273.8 61.2 275.0 59.9 275.0 58.7C275.0 58.3 264.2 58.1 250.9 58.2L226.9 58.5L222.9 70.0C220.7 76.3 216.5 88.9 213.4 97.9C207.2 116.4 206.6 117.8 203.6 120.3C196.8 126.1 197.7 126.0 167.7 126.0L139.8 126.0L136.9 123.1C134.4 120.6 134.0 119.4 134.0 114.6C134.0 111.6 134.4 108.1 134.9 106.8C135.4 105.5 138.1 97.1 141.0 88.0C143.9 78.9 147.1 69.0 148.1 65.9C149.2 62.9 150.0 59.8 150.0 59.2C150.0 58.3 145.9 58.0 133.8 58.2L117.5 58.5L111.4 76.5C108.1 86.4 105.0 95.2 104.7 96.0C103.2 99.8 100.8 108.1 101.2 108.5C101.4 108.7 106.9 109.0 113.4 109.1C121.5 109.2 125.3 109.6 125.6 110.4C125.9 111.1 125.3 114.8 124.3 118.6L122.4 125.5L103.2 125.8C84.0 126.0 83.9 126.0 81.5 123.6ZM188.6 108.2C189.2 107.8 189.9 106.6 190.3 105.5C190.6 104.4 194.1 94.3 198.0 83.0C201.9 71.7 205.4 61.5 205.7 60.2L206.2 58.0L189.2 58.0C173.9 58.0 172.0 58.2 171.1 59.8C170.3 61.3 163.6 81.3 160.9 90.0C160.3 91.9 159.5 94.4 159.0 95.5C157.1 100.4 155.8 106.0 156.3 107.4C156.8 108.8 159.2 109.0 172.2 109.0C180.6 109.0 188.0 108.6 188.6 108.2ZM316.0 123.2C311.8 121.1 308.0 114.8 308.0 109.8C307.9 93.1 335.9 60.3 359.2 49.6C371.8 43.8 378.8 42.0 388.3 42.0C393.8 42.0 396.3 42.5 398.9 44.1C404.7 47.6 405.9 49.8 406.0 56.5C406.0 66.7 400.3 73.9 392.1 74.3C388.6 74.4 387.4 74.0 385.9 72.1C383.2 68.8 383.4 66.0 386.4 66.0C389.9 66.0 394.2 61.3 393.8 57.7C393.1 50.8 381.3 49.1 370.0 54.3C354.1 61.4 340.8 74.6 327.6 96.0C322.7 103.9 322.1 106.0 324.5 108.0C328.3 111.1 335.4 104.5 345.2 88.9C348.1 84.3 353.2 77.0 356.4 72.7C367.4 58.1 374.3 53.1 381.4 54.4C387.6 55.6 390.3 62.0 384.7 62.0C379.6 62.0 369.5 74.0 360.5 90.5C349.7 110.4 341.1 120.4 332.0 123.3C325.3 125.5 320.4 125.4 316.0 123.2ZM479.7 123.0C475.5 119.7 473.7 115.4 474.4 110.7C475.2 105.8 477.6 100.5 480.7 96.7C482.0 95.1 483.0 92.8 483.0 91.5C483.0 88.5 485.8 85.7 487.9 86.6C491.6 88.1 492.9 88.1 495.4 86.4C497.4 85.2 498.0 84.0 497.8 82.2C497.2 77.2 491.3 76.7 487.1 81.2C481.7 87.1 479.6 90.4 471.9 105.4C467.4 114.3 463.6 121.7 463.4 121.8C463.3 122.0 460.1 122.6 456.3 123.0C450.5 123.8 449.3 123.7 448.3 122.3C447.1 120.8 446.6 120.8 441.0 122.3C437.7 123.2 433.8 124.0 432.3 124.0C425.6 123.9 424.1 118.3 428.8 110.9C435.1 100.9 437.2 94.0 434.0 94.0C431.4 94.0 424.1 103.2 419.6 112.3C416.9 117.7 413.8 122.6 412.8 123.1C411.8 123.7 408.6 124.0 405.7 123.8C399.2 123.4 398.8 122.2 402.9 113.8C404.5 110.4 405.7 107.4 405.5 107.2C405.3 107.0 403.0 109.0 400.3 111.7C393.8 118.3 389.3 121.4 384.4 122.8C372.8 126.1 365.7 122.6 363.5 112.7C363.1 110.5 362.5 110.0 361.2 110.6C358.1 111.9 354.2 112.2 353.6 111.2C352.7 109.7 358.8 102.0 360.9 102.0C362.7 102.0 364.6 100.7 376.2 91.6C383.7 85.8 390.9 83.3 395.9 84.9C400.9 86.4 402.7 89.7 400.7 93.6C398.8 97.3 396.7 99.2 390.5 102.5C387.8 104.0 384.7 105.9 383.8 106.8C381.3 108.9 381.5 112.0 384.0 112.0C387.4 112.0 394.0 107.2 406.5 95.5C422.1 81.0 424.7 79.7 429.1 84.1C431.1 86.1 431.3 86.1 435.1 84.6C443.2 81.3 449.9 83.7 451.5 90.2C452.1 92.6 449.6 99.1 445.1 106.9C443.0 110.5 443.3 113.0 445.9 113.0C451.0 113.0 458.0 102.8 471.1 76.5C479.0 60.5 481.4 56.6 486.2 51.8C496.1 41.9 505.5 39.1 509.9 44.6C511.1 46.1 512.0 48.1 512.0 49.0C512.0 52.7 508.6 58.5 503.3 64.2C497.8 69.9 497.7 70.0 500.5 70.0C512.6 70.0 517.1 81.8 507.9 89.2C505.5 91.1 502.8 92.2 499.4 92.6C494.7 93.2 494.3 93.5 492.7 97.4C489.7 104.8 490.9 112.0 495.3 112.0C497.7 112.0 498.7 110.7 503.2 102.0C506.5 95.5 513.9 87.7 519.9 84.4C525.1 81.4 530.1 81.4 535.0 84.1L538.8 86.3L541.8 84.1C543.7 82.8 546.3 82.0 548.9 82.0C555.0 82.0 555.2 84.1 549.6 89.8C544.3 95.2 542.2 98.7 541.4 104.0C540.7 108.5 542.0 109.7 545.9 108.0C549.9 106.4 553.9 100.7 559.6 89.0C561.0 86.0 564.0 79.7 566.3 75.0C574.2 58.3 583.3 47.0 592.2 42.4C598.2 39.3 602.1 39.3 605.7 42.4C608.1 44.5 608.5 45.6 608.5 49.8C608.5 53.8 607.9 55.7 605.5 59.2C601.5 64.8 592.0 72.5 584.6 76.1C578.3 79.1 576.0 82.1 567.2 98.6C562.6 107.3 563.1 112.0 568.6 112.0C571.1 112.0 573.7 108.9 578.5 100.6C585.0 89.1 598.7 78.5 608.4 77.4C613.8 76.7 614.0 76.8 615.0 79.6L616.1 82.5L617.9 80.2C619.4 78.1 620.1 77.9 624.8 78.6C627.7 79.0 630.3 79.6 630.6 80.1C630.9 80.6 629.6 83.5 627.9 86.7C626.1 89.9 623.4 95.1 621.8 98.2C616.2 109.0 619.9 113.1 629.9 106.9C632.7 105.1 635.3 104.0 635.7 104.3C636.4 105.0 632.2 110.8 628.2 114.6C624.6 118.0 616.3 122.0 612.7 122.0C611.1 122.0 608.6 121.2 607.2 120.2C605.7 119.2 604.0 118.1 603.4 117.7C602.8 117.4 600.1 118.3 597.4 119.7C593.7 121.6 590.9 122.3 585.8 122.4C579.8 122.5 578.9 122.2 576.3 119.8L573.4 117.0L568.5 119.6C565.7 121.0 561.0 122.4 557.9 122.7C552.3 123.3 550.5 122.5 548.2 118.4C547.4 117.0 546.6 117.2 542.0 119.4C534.7 122.9 528.4 123.1 526.0 119.9L524.2 117.5L520.0 119.8C514.5 122.7 507.2 122.8 504.2 120.0C503.0 118.9 501.9 118.0 501.6 118.0C501.3 118.0 499.0 119.3 496.3 121.0C489.7 125.1 483.4 125.9 479.7 123.0ZM527.6 107.0C529.7 105.2 533.9 97.1 534.2 94.3C534.6 90.8 531.9 89.2 528.6 91.0C523.7 93.6 519.9 97.5 518.5 101.5C516.6 107.1 518.0 109.4 522.7 108.7C524.6 108.4 526.8 107.6 527.6 107.0ZM599.3 106.8C603.4 104.6 613.7 89.3 612.1 87.7C609.5 85.1 596.6 92.7 592.6 99.2C591.0 101.9 590.5 106.1 591.7 107.3C592.7 108.4 596.9 108.1 599.3 106.8ZM391.7 94.8C393.7 93.2 391.7 91.6 388.6 92.4C385.7 93.1 383.0 95.6 383.0 97.6C383.0 98.8 383.5 98.8 386.7 97.5C388.7 96.6 391.0 95.4 391.7 94.8ZM493.4 65.4C498.5 60.2 500.6 53.9 496.2 56.6C494.3 57.8 487.0 67.8 487.0 69.2C487.0 70.5 490.2 68.6 493.4 65.4ZM587.0 65.4C596.1 59.3 602.9 49.0 597.9 49.0C596.2 49.0 587.0 59.1 584.9 63.2C582.8 67.4 583.3 67.9 587.0 65.4Z"/></svg></a>
+ <nav class="main" id="menu" data-menu aria-label="Glavna navigacija"><ul>
+  <li><a href="#program">Proizvodi</a></li>
+  <li><a href="#individualizacija">Individualizacija</a></li>
+  <li><a href="#povijest">Povijest</a></li>
+  <li><a href="#kontakt">Kontakt</a></li>
+ </ul></nav>
+ <div class="lang" aria-label="Jezik"><span>HR</span><span>EN</span></div>
+ <a class="btn btn-red btn-sm" href="#kontakt">Zatražite ponudu</a>
+ <button class="menu-btn" data-menu-btn aria-expanded="false" aria-controls="menu">Izbornik</button>
 </div></header>
 
-<div class="hero">
-<div>
-<div class="eyebrow">Tvornica olovaka Zagreb · od 1937.</div>
-<h1>Hrvatsko pisalo s <em>tradicijom</em> koja traje.</h1>
-<p class="lead">Školski i uredski pribor, Penkala nalivpera i kemijske olovke te proizvodi s logotipom vaše tvrtke. Proizvedeno u Zagrebu.</p>
-<div class="cta"><a class="btn btn-red" href="#program">Pogledajte katalog</a><a class="btn btn-line" href="#individualizacija">Proizvodi s vašim logom</a></div>
-</div>
-<div class="pencils" aria-hidden="true"><div class="pencil p1"></div><div class="pencil p2"></div><div class="pencil p3"></div><div class="stamp"><div><b>1937</b>Zagreb</div></div></div>
-</div>
+<main id="sadrzaj">
+<section class="hero" aria-labelledby="h1" style="padding:0">
+ <div class="wrap">
+  <div>
+   <h1 id="h1">Olovke iz Zagreba, <span class="thin">s imenom koje svijet zna od 1906.</span></h1>
+   <p class="lead">TOZ Penkala od 1937. proizvodi školski i uredski pribor. Grafitne olovke, bojice, tempere, flomasteri i garniture Penkala nastaju u našoj tvornici u Zagrebu, a približno polovina proizvodnje odlazi na svjetsko tržište.</p>
+   <div class="cta">
+    <a class="btn btn-red" href="#program">Pogledajte proizvodni program</a>
+    <a class="btn btn-ink" href="#individualizacija">Pribor s logom vaše tvrtke</a>
+   </div>
+   <div class="notes">
+    <div><b>1937.</b><span>osnovana tvornica</span></div>
+    <div><b>≈ 50 %</b><span>proizvodnje za izvoz</span></div>
+    <div><b>5</b><span>robnih marki</span></div>
+   </div>
+  </div>
+  <div class="writing" aria-hidden="true">
+   <svg class="sig" viewBox="300 30 345 105"><path d="M316.0 123.2C311.8 121.1 308.0 114.8 308.0 109.8C307.9 93.1 335.9 60.3 359.2 49.6C371.8 43.8 378.8 42.0 388.3 42.0C393.8 42.0 396.3 42.5 398.9 44.1C404.7 47.6 405.9 49.8 406.0 56.5C406.0 66.7 400.3 73.9 392.1 74.3C388.6 74.4 387.4 74.0 385.9 72.1C383.2 68.8 383.4 66.0 386.4 66.0C389.9 66.0 394.2 61.3 393.8 57.7C393.1 50.8 381.3 49.1 370.0 54.3C354.1 61.4 340.8 74.6 327.6 96.0C322.7 103.9 322.1 106.0 324.5 108.0C328.3 111.1 335.4 104.5 345.2 88.9C348.1 84.3 353.2 77.0 356.4 72.7C367.4 58.1 374.3 53.1 381.4 54.4C387.6 55.6 390.3 62.0 384.7 62.0C379.6 62.0 369.5 74.0 360.5 90.5C349.7 110.4 341.1 120.4 332.0 123.3C325.3 125.5 320.4 125.4 316.0 123.2ZM479.7 123.0C475.5 119.7 473.7 115.4 474.4 110.7C475.2 105.8 477.6 100.5 480.7 96.7C482.0 95.1 483.0 92.8 483.0 91.5C483.0 88.5 485.8 85.7 487.9 86.6C491.6 88.1 492.9 88.1 495.4 86.4C497.4 85.2 498.0 84.0 497.8 82.2C497.2 77.2 491.3 76.7 487.1 81.2C481.7 87.1 479.6 90.4 471.9 105.4C467.4 114.3 463.6 121.7 463.4 121.8C463.3 122.0 460.1 122.6 456.3 123.0C450.5 123.8 449.3 123.7 448.3 122.3C447.1 120.8 446.6 120.8 441.0 122.3C437.7 123.2 433.8 124.0 432.3 124.0C425.6 123.9 424.1 118.3 428.8 110.9C435.1 100.9 437.2 94.0 434.0 94.0C431.4 94.0 424.1 103.2 419.6 112.3C416.9 117.7 413.8 122.6 412.8 123.1C411.8 123.7 408.6 124.0 405.7 123.8C399.2 123.4 398.8 122.2 402.9 113.8C404.5 110.4 405.7 107.4 405.5 107.2C405.3 107.0 403.0 109.0 400.3 111.7C393.8 118.3 389.3 121.4 384.4 122.8C372.8 126.1 365.7 122.6 363.5 112.7C363.1 110.5 362.5 110.0 361.2 110.6C358.1 111.9 354.2 112.2 353.6 111.2C352.7 109.7 358.8 102.0 360.9 102.0C362.7 102.0 364.6 100.7 376.2 91.6C383.7 85.8 390.9 83.3 395.9 84.9C400.9 86.4 402.7 89.7 400.7 93.6C398.8 97.3 396.7 99.2 390.5 102.5C387.8 104.0 384.7 105.9 383.8 106.8C381.3 108.9 381.5 112.0 384.0 112.0C387.4 112.0 394.0 107.2 406.5 95.5C422.1 81.0 424.7 79.7 429.1 84.1C431.1 86.1 431.3 86.1 435.1 84.6C443.2 81.3 449.9 83.7 451.5 90.2C452.1 92.6 449.6 99.1 445.1 106.9C443.0 110.5 443.3 113.0 445.9 113.0C451.0 113.0 458.0 102.8 471.1 76.5C479.0 60.5 481.4 56.6 486.2 51.8C496.1 41.9 505.5 39.1 509.9 44.6C511.1 46.1 512.0 48.1 512.0 49.0C512.0 52.7 508.6 58.5 503.3 64.2C497.8 69.9 497.7 70.0 500.5 70.0C512.6 70.0 517.1 81.8 507.9 89.2C505.5 91.1 502.8 92.2 499.4 92.6C494.7 93.2 494.3 93.5 492.7 97.4C489.7 104.8 490.9 112.0 495.3 112.0C497.7 112.0 498.7 110.7 503.2 102.0C506.5 95.5 513.9 87.7 519.9 84.4C525.1 81.4 530.1 81.4 535.0 84.1L538.8 86.3L541.8 84.1C543.7 82.8 546.3 82.0 548.9 82.0C555.0 82.0 555.2 84.1 549.6 89.8C544.3 95.2 542.2 98.7 541.4 104.0C540.7 108.5 542.0 109.7 545.9 108.0C549.9 106.4 553.9 100.7 559.6 89.0C561.0 86.0 564.0 79.7 566.3 75.0C574.2 58.3 583.3 47.0 592.2 42.4C598.2 39.3 602.1 39.3 605.7 42.4C608.1 44.5 608.5 45.6 608.5 49.8C608.5 53.8 607.9 55.7 605.5 59.2C601.5 64.8 592.0 72.5 584.6 76.1C578.3 79.1 576.0 82.1 567.2 98.6C562.6 107.3 563.1 112.0 568.6 112.0C571.1 112.0 573.7 108.9 578.5 100.6C585.0 89.1 598.7 78.5 608.4 77.4C613.8 76.7 614.0 76.8 615.0 79.6L616.1 82.5L617.9 80.2C619.4 78.1 620.1 77.9 624.8 78.6C627.7 79.0 630.3 79.6 630.6 80.1C630.9 80.6 629.6 83.5 627.9 86.7C626.1 89.9 623.4 95.1 621.8 98.2C616.2 109.0 619.9 113.1 629.9 106.9C632.7 105.1 635.3 104.0 635.7 104.3C636.4 105.0 632.2 110.8 628.2 114.6C624.6 118.0 616.3 122.0 612.7 122.0C611.1 122.0 608.6 121.2 607.2 120.2C605.7 119.2 604.0 118.1 603.4 117.7C602.8 117.4 600.1 118.3 597.4 119.7C593.7 121.6 590.9 122.3 585.8 122.4C579.8 122.5 578.9 122.2 576.3 119.8L573.4 117.0L568.5 119.6C565.7 121.0 561.0 122.4 557.9 122.7C552.3 123.3 550.5 122.5 548.2 118.4C547.4 117.0 546.6 117.2 542.0 119.4C534.7 122.9 528.4 123.1 526.0 119.9L524.2 117.5L520.0 119.8C514.5 122.7 507.2 122.8 504.2 120.0C503.0 118.9 501.9 118.0 501.6 118.0C501.3 118.0 499.0 119.3 496.3 121.0C489.7 125.1 483.4 125.9 479.7 123.0ZM527.6 107.0C529.7 105.2 533.9 97.1 534.2 94.3C534.6 90.8 531.9 89.2 528.6 91.0C523.7 93.6 519.9 97.5 518.5 101.5C516.6 107.1 518.0 109.4 522.7 108.7C524.6 108.4 526.8 107.6 527.6 107.0ZM599.3 106.8C603.4 104.6 613.7 89.3 612.1 87.7C609.5 85.1 596.6 92.7 592.6 99.2C591.0 101.9 590.5 106.1 591.7 107.3C592.7 108.4 596.9 108.1 599.3 106.8ZM391.7 94.8C393.7 93.2 391.7 91.6 388.6 92.4C385.7 93.1 383.0 95.6 383.0 97.6C383.0 98.8 383.5 98.8 386.7 97.5C388.7 96.6 391.0 95.4 391.7 94.8ZM493.4 65.4C498.5 60.2 500.6 53.9 496.2 56.6C494.3 57.8 487.0 67.8 487.0 69.2C487.0 70.5 490.2 68.6 493.4 65.4ZM587.0 65.4C596.1 59.3 602.9 49.0 597.9 49.0C596.2 49.0 587.0 59.1 584.9 63.2C582.8 67.4 583.3 67.9 587.0 65.4Z" pathLength="1" style="--len:1"/></svg>
+   <img class="pen" src="/redizajn/img/toz-penkala/pen-admiral-gold.webp" width="504" height="135" alt="">
+   <div class="tag"><em>Penkala Admiral Gold Adriatik</em>nalivpero iz programa Penkala</div>
+  </div>
+ </div>
+</section>
 
-<section id="program"><div class="wrap">
-<h2>Proizvodni program</h2>
-<p class="sub">Od prve grafitne olovke do nalivpera s perom od 18 karatnog zlata.</p>
-<div class="grid4">
-<div class="card"><div class="ic" style="background:#f8e3e3">🖋️</div><h3>Program Penkala</h3><p>Nalivpera i kemijske olovke Jubilej, President, Admiral i Milenij. Poklon s hrvatskim potpisom.</p><a href="#">Pogledaj →</a></div>
-<div class="card"><div class="ic" style="background:#e3e8f3">✏️</div><h3>Školski pribor</h3><p>Grafitne olovke, drvene bojice, flomasteri, pastele, tempere, vodene boje i plastelin.</p><a href="#">Pogledaj →</a></div>
-<div class="card"><div class="ic" style="background:#f4ead6">📎</div><h3>Uredski pribor</h3><p>Rexpen pisaći pribor, metalne i plastične kemijske olovke, refili, korektori i tinte.</p><a href="#">Pogledaj →</a></div>
-<div class="card"><div class="ic" style="background:#e6f0ea">🎁</div><h3>Blisteri</h3><p>Pakiranja za maloprodaju, spremna za police trgovina i knjižara.</p><a href="#">Pogledaj →</a></div>
-</div>
-<p style="margin-top:28px"><a class="btn btn-line" href="#">Preuzmite PDF katalog</a></p>
+<section id="program" aria-labelledby="h-program"><div class="wrap">
+ <div class="split-head">
+  <div><h2 class="h2" id="h-program">Proizvodni program</h2>
+  <p class="intro">Od prve grafitne olovke u pernici do garniture na direktorskom stolu. Proizvodi u rangu kvalitete renomiranih svjetskih proizvođača, po bitno nižoj cijeni.</p></div>
+  <a class="btn btn-ink btn-sm" href="#kontakt">Zatražite katalog</a>
+ </div>
+ <div class="program">
+  <a class="tile t-penkala" href="#penkala">
+   <h3>Program Penkala</h3>
+   <p>Garniture nalivpera i kemijskih olovaka za poslovne poklone i posebne prigode.</p>
+   <div class="script" aria-hidden="true"><svg viewBox="300 30 345 105"><path fill="currentColor" fill-rule="evenodd" d="M316.0 123.2C311.8 121.1 308.0 114.8 308.0 109.8C307.9 93.1 335.9 60.3 359.2 49.6C371.8 43.8 378.8 42.0 388.3 42.0C393.8 42.0 396.3 42.5 398.9 44.1C404.7 47.6 405.9 49.8 406.0 56.5C406.0 66.7 400.3 73.9 392.1 74.3C388.6 74.4 387.4 74.0 385.9 72.1C383.2 68.8 383.4 66.0 386.4 66.0C389.9 66.0 394.2 61.3 393.8 57.7C393.1 50.8 381.3 49.1 370.0 54.3C354.1 61.4 340.8 74.6 327.6 96.0C322.7 103.9 322.1 106.0 324.5 108.0C328.3 111.1 335.4 104.5 345.2 88.9C348.1 84.3 353.2 77.0 356.4 72.7C367.4 58.1 374.3 53.1 381.4 54.4C387.6 55.6 390.3 62.0 384.7 62.0C379.6 62.0 369.5 74.0 360.5 90.5C349.7 110.4 341.1 120.4 332.0 123.3C325.3 125.5 320.4 125.4 316.0 123.2ZM479.7 123.0C475.5 119.7 473.7 115.4 474.4 110.7C475.2 105.8 477.6 100.5 480.7 96.7C482.0 95.1 483.0 92.8 483.0 91.5C483.0 88.5 485.8 85.7 487.9 86.6C491.6 88.1 492.9 88.1 495.4 86.4C497.4 85.2 498.0 84.0 497.8 82.2C497.2 77.2 491.3 76.7 487.1 81.2C481.7 87.1 479.6 90.4 471.9 105.4C467.4 114.3 463.6 121.7 463.4 121.8C463.3 122.0 460.1 122.6 456.3 123.0C450.5 123.8 449.3 123.7 448.3 122.3C447.1 120.8 446.6 120.8 441.0 122.3C437.7 123.2 433.8 124.0 432.3 124.0C425.6 123.9 424.1 118.3 428.8 110.9C435.1 100.9 437.2 94.0 434.0 94.0C431.4 94.0 424.1 103.2 419.6 112.3C416.9 117.7 413.8 122.6 412.8 123.1C411.8 123.7 408.6 124.0 405.7 123.8C399.2 123.4 398.8 122.2 402.9 113.8C404.5 110.4 405.7 107.4 405.5 107.2C405.3 107.0 403.0 109.0 400.3 111.7C393.8 118.3 389.3 121.4 384.4 122.8C372.8 126.1 365.7 122.6 363.5 112.7C363.1 110.5 362.5 110.0 361.2 110.6C358.1 111.9 354.2 112.2 353.6 111.2C352.7 109.7 358.8 102.0 360.9 102.0C362.7 102.0 364.6 100.7 376.2 91.6C383.7 85.8 390.9 83.3 395.9 84.9C400.9 86.4 402.7 89.7 400.7 93.6C398.8 97.3 396.7 99.2 390.5 102.5C387.8 104.0 384.7 105.9 383.8 106.8C381.3 108.9 381.5 112.0 384.0 112.0C387.4 112.0 394.0 107.2 406.5 95.5C422.1 81.0 424.7 79.7 429.1 84.1C431.1 86.1 431.3 86.1 435.1 84.6C443.2 81.3 449.9 83.7 451.5 90.2C452.1 92.6 449.6 99.1 445.1 106.9C443.0 110.5 443.3 113.0 445.9 113.0C451.0 113.0 458.0 102.8 471.1 76.5C479.0 60.5 481.4 56.6 486.2 51.8C496.1 41.9 505.5 39.1 509.9 44.6C511.1 46.1 512.0 48.1 512.0 49.0C512.0 52.7 508.6 58.5 503.3 64.2C497.8 69.9 497.7 70.0 500.5 70.0C512.6 70.0 517.1 81.8 507.9 89.2C505.5 91.1 502.8 92.2 499.4 92.6C494.7 93.2 494.3 93.5 492.7 97.4C489.7 104.8 490.9 112.0 495.3 112.0C497.7 112.0 498.7 110.7 503.2 102.0C506.5 95.5 513.9 87.7 519.9 84.4C525.1 81.4 530.1 81.4 535.0 84.1L538.8 86.3L541.8 84.1C543.7 82.8 546.3 82.0 548.9 82.0C555.0 82.0 555.2 84.1 549.6 89.8C544.3 95.2 542.2 98.7 541.4 104.0C540.7 108.5 542.0 109.7 545.9 108.0C549.9 106.4 553.9 100.7 559.6 89.0C561.0 86.0 564.0 79.7 566.3 75.0C574.2 58.3 583.3 47.0 592.2 42.4C598.2 39.3 602.1 39.3 605.7 42.4C608.1 44.5 608.5 45.6 608.5 49.8C608.5 53.8 607.9 55.7 605.5 59.2C601.5 64.8 592.0 72.5 584.6 76.1C578.3 79.1 576.0 82.1 567.2 98.6C562.6 107.3 563.1 112.0 568.6 112.0C571.1 112.0 573.7 108.9 578.5 100.6C585.0 89.1 598.7 78.5 608.4 77.4C613.8 76.7 614.0 76.8 615.0 79.6L616.1 82.5L617.9 80.2C619.4 78.1 620.1 77.9 624.8 78.6C627.7 79.0 630.3 79.6 630.6 80.1C630.9 80.6 629.6 83.5 627.9 86.7C626.1 89.9 623.4 95.1 621.8 98.2C616.2 109.0 619.9 113.1 629.9 106.9C632.7 105.1 635.3 104.0 635.7 104.3C636.4 105.0 632.2 110.8 628.2 114.6C624.6 118.0 616.3 122.0 612.7 122.0C611.1 122.0 608.6 121.2 607.2 120.2C605.7 119.2 604.0 118.1 603.4 117.7C602.8 117.4 600.1 118.3 597.4 119.7C593.7 121.6 590.9 122.3 585.8 122.4C579.8 122.5 578.9 122.2 576.3 119.8L573.4 117.0L568.5 119.6C565.7 121.0 561.0 122.4 557.9 122.7C552.3 123.3 550.5 122.5 548.2 118.4C547.4 117.0 546.6 117.2 542.0 119.4C534.7 122.9 528.4 123.1 526.0 119.9L524.2 117.5L520.0 119.8C514.5 122.7 507.2 122.8 504.2 120.0C503.0 118.9 501.9 118.0 501.6 118.0C501.3 118.0 499.0 119.3 496.3 121.0C489.7 125.1 483.4 125.9 479.7 123.0ZM527.6 107.0C529.7 105.2 533.9 97.1 534.2 94.3C534.6 90.8 531.9 89.2 528.6 91.0C523.7 93.6 519.9 97.5 518.5 101.5C516.6 107.1 518.0 109.4 522.7 108.7C524.6 108.4 526.8 107.6 527.6 107.0ZM599.3 106.8C603.4 104.6 613.7 89.3 612.1 87.7C609.5 85.1 596.6 92.7 592.6 99.2C591.0 101.9 590.5 106.1 591.7 107.3C592.7 108.4 596.9 108.1 599.3 106.8ZM391.7 94.8C393.7 93.2 391.7 91.6 388.6 92.4C385.7 93.1 383.0 95.6 383.0 97.6C383.0 98.8 383.5 98.8 386.7 97.5C388.7 96.6 391.0 95.4 391.7 94.8ZM493.4 65.4C498.5 60.2 500.6 53.9 496.2 56.6C494.3 57.8 487.0 67.8 487.0 69.2C487.0 70.5 490.2 68.6 493.4 65.4ZM587.0 65.4C596.1 59.3 602.9 49.0 597.9 49.0C596.2 49.0 587.0 59.1 584.9 63.2C582.8 67.4 583.3 67.9 587.0 65.4Z"/></svg></div>
+   <p class="since">nalivpera i kemijske olovke</p>
+   <ul><li>Jubilej</li><li>President</li><li>Milenij</li><li>Admiral</li></ul>
+   <span class="more">Pogledajte garniture</span>
+  </a>
+  <a class="tile t-skola" href="#grupe">
+   <img class="bojice" src="/redizajn/img/toz-penkala/artist-bojice.webp" width="425" height="440" alt="" loading="lazy">
+   <h3>Školski pribor</h3>
+   <p>Sve za likovni i pisanje, od prvog razreda nadalje.</p>
+   <ul><li>Grafitne olovke</li><li>Drvene bojice</li><li>Flomasteri</li><li>Tempere</li><li>Plastelin</li><li>Pernice</li></ul>
+  </a>
+  <a class="tile t-ured" href="#grupe">
+   <h3>Uredski pribor</h3>
+   <p>Pouzdan pribor za svakodnevni rad u uredu.</p>
+   <ul><li>Garniture Rexpen</li><li>Kemijske olovke</li><li>Refili</li><li>Korektori</li><li>Tinte i patrone</li><li>Mape</li></ul>
+  </a>
+  <a class="tile t-indiv" href="#individualizacija">
+   <div><h3>Individualizacija</h3><p>Olovke, garniture i ambalaža s imenom vaše tvrtke ili branda.</p><span class="more">Kako funkcionira</span></div>
+   <div class="pencil" aria-hidden="true"><div class="tip"></div><div class="body">VAŠ LOGO</div><div class="end"></div></div>
+  </a>
+ </div>
+ <div class="brands" aria-label="Robne marke"><small>Naše robne marke</small><span>Penkala</span><span>Rexpen</span><span>Leonhardi</span><span>Fantasy</span><span>Hlapić</span></div>
 </div></section>
 
-<section id="individualizacija" class="dark"><div class="wrap split">
-<div>
-<div class="eyebrow">Za tvrtke i institucije</div>
-<h2>Vaš logo na olovci koja se pamti</h2>
-<p class="sub">Pomažemo vam odabrati proizvod prema ciljnoj skupini, filozofiji branda i budžetu, od promotivnih kemijskih do poklon garnitura Penkala.</p>
-<a class="btn btn-red" href="#kontakt">Zatražite ponudu</a>
-</div>
-<div class="steps">
-<div class="step"><b>1</b><div><strong>Odaberete proizvod</strong><br><span style="color:#b9bfcc">Kemijske, olovke, flomasteri ili garniture.</span></div></div>
-<div class="step"><b>2</b><div><strong>Pošaljete logo</strong><br><span style="color:#b9bfcc">Pripremamo prijedlog i uzorak.</span></div></div>
-<div class="step"><b>3</b><div><strong>Proizvodimo u Zagrebu</strong><br><span style="color:#b9bfcc">Isporuka na vašu adresu.</span></div></div>
-</div>
+<section class="premium" id="penkala" aria-labelledby="h-penkala"><div class="wrap">
+ <div>
+  <h2 class="h2" id="h-penkala">Garniture Penkala, za potpis koji se pamti</h2>
+  <p class="intro">Nalivpera i kemijske olovke izrađene po najvišim standardima kvalitete. Na temelju ugovora o ekskluzivnim pravima TOZ nosi ime i zaštitni znak Penkala.</p>
+  <div class="lines">
+   <div><b>Jubilej</b><span>F, T, R i edicija Domovina</span></div>
+   <div><b>President</b><span>LA, DC i C</span></div>
+   <div><b>Milenij</b><span>edicije Europa i Prestige</span></div>
+   <div><b>Admiral</b><span>edicije Adriatik i Prestige</span></div>
+  </div>
+  <a class="btn btn-ink" href="#kontakt">Upit za poslovne poklone</a>
+ </div>
+ <div class="gold"><img src="/redizajn/img/toz-penkala/set-milenij-gold.webp" width="720" height="410" alt="Penkala Milenij Gold Europa, nalivpero i kemijska olovka" loading="lazy"></div>
 </div></section>
 
-<section id="povijest"><div class="wrap split">
-<div><h2>Ime koje znači pisanje</h2><p class="sub">Slavoljub Penkala usavršio je mehaničku olovku 1906. godine. Tvornica olovaka Zagreb nastavlja tu tradiciju više od 85 godina.</p></div>
-<div class="timeline">
-<div><strong>1906.</strong>Slavoljub Penkala patentira mehaničku olovku.</div>
-<div><strong>1937.</strong>U Zagrebu počinje s radom tvornica olovaka i pastela.</div>
-<div><strong>2012.</strong>Fair play povelju hrvatske olimpijske delegacije u Londonu potpisuju flomasterima TOZ Penkala.</div>
-<div><strong>Danas</strong>Vodeći proizvođač školskog i uredskog pribora u srednjoj i jugoistočnoj Europi.</div>
-</div>
+<section id="individualizacija" aria-labelledby="h-indiv"><div class="wrap indiv">
+ <div>
+  <h2 class="h2" id="h-indiv">Vaš logo na olovci koju ljudi svaki dan drže u ruci</h2>
+  <p class="intro">Pomoći ćemo vam u odabiru, uzimajući u obzir ciljnu skupinu, filozofiju branda i željeni cjenovni razred.</p>
+  <ol class="steps">
+   <li><div><b>Odaberite artikl</b><span>Cijeli program Penkala i Rexpen te sav školski pribor.</span></div></li>
+   <li><div><b>Dotisak na artikl ili ambalažu</b><span>Vaš znak, poruka ili naljepnica na proizvodu i pakiranju.</span></div></li>
+   <li><div><b>Ambalaža po vašoj ideji</b><span>Pakiranje možemo oblikovati u potpunosti prema vašoj zamisli.</span></div></li>
+  </ol>
+  <a class="btn btn-red" href="#kontakt">Pošaljite upit za brendiranje</a>
+ </div>
+ <figure class="pencils-card"><img src="/redizajn/img/toz-penkala/olovke-natpisi.webp" width="648" height="288" alt="Olovke s natpisima poput Zajedno smo jači i Sretan rođendan" loading="lazy"><figcaption>Grafitne olovke s dotiskom poruka, iz naše ponude.</figcaption></figure>
 </div></section>
 
-<section id="kontakt" style="background:#efe7d6"><div class="wrap">
-<h2>Kontakt</h2><p class="sub">Odgovaramo na upite u roku jednog radnog dana.</p>
-<div class="contact">
-<div class="card"><h3>Uprava</h3><p>Banjavčićeva 5<br>10000 Zagreb</p></div>
-<div class="card"><h3>Proizvodnja</h3><p>Poljačka 56<br>10090 Zagreb</p></div>
-<div class="card"><h3>Prodaja i marketing</h3><p><a href="mailto:prodaja@toz-penkala.hr">prodaja@toz-penkala.hr</a></p><a href="#">Pošaljite upit →</a></div>
-</div>
+<section class="history" id="povijest" aria-labelledby="h-povijest"><div class="wrap">
+ <h2 class="h2" id="h-povijest">Od prve mehaničke olovke do danas</h2>
+ <p class="intro">Tradicija pisaćeg pribora u Zagrebu počinje s ing. Slavoljubom Penkalom, jednim od vodećih svjetskih izumitelja 20. stoljeća.</p>
+ <ol class="timeline">
+  <li><b>1906.</b><span>Penkala patentira i počinje proizvoditi mehaničku olovku.</span></li>
+  <li><b>1907.</b><span>Slijedi Penkalino nalivpero.</span></li>
+  <li><b>1937.</b><span>U Zagrebu je osnovana Tvornica olovaka Zagreb.</span></li>
+  <li><b>2000.</b><span>Uz suradnju ing. Krunoslava Penkale, proizvodi dobivaju znak Penkala.</span></li>
+  <li><b>2001.</b><span>Tvrtka u svoj naziv preuzima ime Penkala.</span></li>
+ </ol>
+ <div class="archive">
+  <figure class="kar"><img src="/redizajn/img/toz-penkala/karikatura.svg" width="510" height="480" alt="Karikatura Slavoljuba Penkale s olovkom za uhom, zaštitni znak Penkala" loading="lazy"><figcaption>Zaštitni znak Penkala</figcaption></figure>
+  <figure><img src="/redizajn/img/toz-penkala/prva-penkala.webp" width="800" height="276" alt="Originalna kutija Penkala Zagreb i mehanička olovka" loading="lazy"><figcaption>Originalna kutija Penkala Zagreb s mehaničkom olovkom</figcaption></figure>
+  <figure><img src="/redizajn/img/toz-penkala/tvornica.webp" width="781" height="257" alt="Tvornica TOZ Penkala iz zraka" loading="lazy"><figcaption>Proizvodnja, Poljačka 56, Zagreb</figcaption></figure>
+ </div>
 </div></section>
-<footer>© 2026 TOZ Penkala International d.o.o. · Prijedlog redizajna: <a href="https://angelyze.org">Angelyze</a></footer>
+
+<section id="grupe" aria-labelledby="h-grupe"><div class="wrap groups">
+ <div>
+  <h2 class="h2" id="h-grupe">Što proizvodimo</h2>
+  <ul class="cols">
+   <li>Grafitne olovke i drvene bojice</li><li>Mine za olovke i tehničke mine</li><li>Crtaći ugljen</li><li>Flomasteri</li>
+   <li>Tempere, vodene boje, tinte i tuševi</li><li>Voštane boje</li><li>Plastelin i glinamol</li><li>Školski etuiji (pernice)</li>
+   <li>Gumice, šiljila, ljepila i škare</li><li>Garniture, kemijske olovke i nalivpera</li><li>Tehničke olovke</li>
+  </ul>
+ </div>
+ <div class="export">
+  <h3>Pišemo i izvan Hrvatske</h3>
+  <p>Vodeći smo proizvođač školskog i uredskog pribora u srednjoj i jugoistočnoj Europi. Najvažnija izvozna tržišta:</p>
+  <div class="flags"><span>Njemačka</span><span>Turska</span><span>Italija</span><span>Sjeverna Makedonija</span><span>Bosna i Hercegovina</span></div>
+ </div>
+</div></section>
+
+<section class="contact" id="kontakt" aria-labelledby="h-kontakt"><div class="wrap">
+ <div>
+  <h2 class="h2" id="h-kontakt">Razgovarajmo o vašoj narudžbi</h2>
+  <p style="color:#c3c9d8;max-width:34em">Za veleprodaju, poslovne poklone i individualizaciju javite se prodaji.</p>
+  <div class="addr">
+   <div><h3>Sjedište</h3><p>TOZ Penkala International d.o.o.<br>Banjavčićeva 5, 10000 Zagreb</p></div>
+   <div><h3>Proizvodnja</h3><p>Poljačka 56<br>10090 Zagreb</p></div>
+   <div><h3>Prodaja i marketing</h3><p><a href="mailto:prodaja@toz-penkala.hr">prodaja@toz-penkala.hr</a></p></div>
+   <div><h3>Nabava i uvoz</h3><p><a href="mailto:nabava@toz-penkala.hr">nabava@toz-penkala.hr</a></p></div>
+   <div><h3>Sjeverna Makedonija</h3><p>TOZ Penkala DOOEL Skopje<br>Bul. Jane Sandanski 13-V-1, Skopje</p></div>
+  </div>
+ </div>
+ <form class="card" data-demo aria-labelledby="h-upit">
+  <h3 id="h-upit">Upit za ponudu</h3>
+  <div class="f-row"><label>Ime i prezime<input name="ime" autocomplete="name" required></label><label>Tvrtka<input name="tvrtka" autocomplete="organization"></label></div>
+  <div class="f-row"><label>E-mail<input type="email" name="email" autocomplete="email" required></label><label>Telefon<input type="tel" name="tel" autocomplete="tel"></label></div>
+  <label>Zanima me
+   <select name="tema"><option>Veleprodaja školskog pribora</option><option>Uredski pribor</option><option>Garniture Penkala za poslovne poklone</option><option>Individualizacija s logom</option><option>Nešto drugo</option></select>
+  </label>
+  <label>Poruka<textarea name="poruka" placeholder="Količine, rok isporuke, ideja za dotisak…"></textarea></label>
+  <button class="btn btn-red" type="submit">Pošaljite upit</button>
+  <p class="demo-note" role="status">Ovo je prijedlog dizajna, upit nije poslan. U pravoj verziji stiže izravno na prodaja@toz-penkala.hr.</p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <span style="color:#fff"><svg class="logo-svg" viewBox="0 0 640 128" role="img" aria-label="TOZ Penkala"><path fill="currentColor" fill-rule="evenodd" d="M30.0 121.2C13.3 108.8 6.0 97.1 6.0 82.7C6.0 70.7 10.4 61.7 21.2 51.4C29.5 43.5 40.1 36.4 51.0 31.4C62.2 26.2 72.2 22.4 80.5 20.0C93.3 16.3 101.1 14.4 108.0 13.1C111.6 12.4 116.5 11.5 119.0 11.0C152.4 4.6 204.5 4.1 245.0 9.9C265.1 12.8 289.5 19.0 288.8 21.1C288.0 23.2 278.6 32.0 277.5 31.6C276.2 31.2 266.3 28.7 258.5 27.0C254.8 26.2 250.0 25.4 234.0 23.1C217.9 20.7 185.3 19.7 163.8 20.9C152.1 21.6 139.6 22.5 136.0 23.1C116.3 25.9 110.1 27.1 96.0 30.7C78.6 35.2 74.2 36.7 61.4 42.5C44.4 50.3 33.0 59.4 26.5 70.3C22.6 77.0 22.5 86.2 26.3 93.6C29.5 100.0 37.0 107.5 45.7 113.2C52.6 117.7 65.0 124.0 66.9 124.0C67.5 124.0 68.0 124.5 68.0 125.0C68.0 125.6 62.1 126.0 52.2 126.0L36.5 126.0L30.0 121.2ZM81.5 123.6C77.1 119.2 77.2 117.0 83.0 99.6C86.0 90.7 88.6 83.1 88.9 82.6C90.5 79.4 96.8 59.5 96.4 58.8C96.1 58.4 91.6 58.0 86.4 58.0L76.8 58.0L77.5 54.8C78.3 50.7 80.0 45.0 81.0 43.0C81.5 41.9 84.2 41.4 92.0 41.0C99.8 40.6 102.5 40.1 103.0 39.0C103.4 38.2 104.5 35.8 105.4 33.7L107.0 29.9L116.3 30.2C126.5 30.5 125.8 29.8 124.8 38.0L124.5 40.5L212.3 41.0L300.2 41.5L302.6 44.3C305.3 47.5 305.7 51.2 303.6 55.2C302.3 57.6 291.2 68.7 260.2 98.8C255.7 103.2 252.0 107.3 252.0 107.9C252.0 108.7 257.4 109.0 270.0 109.0L288.0 109.0L288.0 111.8C288.0 113.3 287.1 117.0 286.1 120.0L284.3 125.5L253.9 125.8C233.4 125.9 222.6 125.7 220.8 124.9C219.4 124.3 217.6 122.5 217.0 120.9C216.0 118.5 216.1 117.4 218.0 113.5C219.2 111.0 221.3 108.2 222.6 107.1C224.6 105.5 229.7 101.0 244.6 87.5C248.0 84.4 262.9 71.0 268.5 66.0C273.8 61.2 275.0 59.9 275.0 58.7C275.0 58.3 264.2 58.1 250.9 58.2L226.9 58.5L222.9 70.0C220.7 76.3 216.5 88.9 213.4 97.9C207.2 116.4 206.6 117.8 203.6 120.3C196.8 126.1 197.7 126.0 167.7 126.0L139.8 126.0L136.9 123.1C134.4 120.6 134.0 119.4 134.0 114.6C134.0 111.6 134.4 108.1 134.9 106.8C135.4 105.5 138.1 97.1 141.0 88.0C143.9 78.9 147.1 69.0 148.1 65.9C149.2 62.9 150.0 59.8 150.0 59.2C150.0 58.3 145.9 58.0 133.8 58.2L117.5 58.5L111.4 76.5C108.1 86.4 105.0 95.2 104.7 96.0C103.2 99.8 100.8 108.1 101.2 108.5C101.4 108.7 106.9 109.0 113.4 109.1C121.5 109.2 125.3 109.6 125.6 110.4C125.9 111.1 125.3 114.8 124.3 118.6L122.4 125.5L103.2 125.8C84.0 126.0 83.9 126.0 81.5 123.6ZM188.6 108.2C189.2 107.8 189.9 106.6 190.3 105.5C190.6 104.4 194.1 94.3 198.0 83.0C201.9 71.7 205.4 61.5 205.7 60.2L206.2 58.0L189.2 58.0C173.9 58.0 172.0 58.2 171.1 59.8C170.3 61.3 163.6 81.3 160.9 90.0C160.3 91.9 159.5 94.4 159.0 95.5C157.1 100.4 155.8 106.0 156.3 107.4C156.8 108.8 159.2 109.0 172.2 109.0C180.6 109.0 188.0 108.6 188.6 108.2ZM316.0 123.2C311.8 121.1 308.0 114.8 308.0 109.8C307.9 93.1 335.9 60.3 359.2 49.6C371.8 43.8 378.8 42.0 388.3 42.0C393.8 42.0 396.3 42.5 398.9 44.1C404.7 47.6 405.9 49.8 406.0 56.5C406.0 66.7 400.3 73.9 392.1 74.3C388.6 74.4 387.4 74.0 385.9 72.1C383.2 68.8 383.4 66.0 386.4 66.0C389.9 66.0 394.2 61.3 393.8 57.7C393.1 50.8 381.3 49.1 370.0 54.3C354.1 61.4 340.8 74.6 327.6 96.0C322.7 103.9 322.1 106.0 324.5 108.0C328.3 111.1 335.4 104.5 345.2 88.9C348.1 84.3 353.2 77.0 356.4 72.7C367.4 58.1 374.3 53.1 381.4 54.4C387.6 55.6 390.3 62.0 384.7 62.0C379.6 62.0 369.5 74.0 360.5 90.5C349.7 110.4 341.1 120.4 332.0 123.3C325.3 125.5 320.4 125.4 316.0 123.2ZM479.7 123.0C475.5 119.7 473.7 115.4 474.4 110.7C475.2 105.8 477.6 100.5 480.7 96.7C482.0 95.1 483.0 92.8 483.0 91.5C483.0 88.5 485.8 85.7 487.9 86.6C491.6 88.1 492.9 88.1 495.4 86.4C497.4 85.2 498.0 84.0 497.8 82.2C497.2 77.2 491.3 76.7 487.1 81.2C481.7 87.1 479.6 90.4 471.9 105.4C467.4 114.3 463.6 121.7 463.4 121.8C463.3 122.0 460.1 122.6 456.3 123.0C450.5 123.8 449.3 123.7 448.3 122.3C447.1 120.8 446.6 120.8 441.0 122.3C437.7 123.2 433.8 124.0 432.3 124.0C425.6 123.9 424.1 118.3 428.8 110.9C435.1 100.9 437.2 94.0 434.0 94.0C431.4 94.0 424.1 103.2 419.6 112.3C416.9 117.7 413.8 122.6 412.8 123.1C411.8 123.7 408.6 124.0 405.7 123.8C399.2 123.4 398.8 122.2 402.9 113.8C404.5 110.4 405.7 107.4 405.5 107.2C405.3 107.0 403.0 109.0 400.3 111.7C393.8 118.3 389.3 121.4 384.4 122.8C372.8 126.1 365.7 122.6 363.5 112.7C363.1 110.5 362.5 110.0 361.2 110.6C358.1 111.9 354.2 112.2 353.6 111.2C352.7 109.7 358.8 102.0 360.9 102.0C362.7 102.0 364.6 100.7 376.2 91.6C383.7 85.8 390.9 83.3 395.9 84.9C400.9 86.4 402.7 89.7 400.7 93.6C398.8 97.3 396.7 99.2 390.5 102.5C387.8 104.0 384.7 105.9 383.8 106.8C381.3 108.9 381.5 112.0 384.0 112.0C387.4 112.0 394.0 107.2 406.5 95.5C422.1 81.0 424.7 79.7 429.1 84.1C431.1 86.1 431.3 86.1 435.1 84.6C443.2 81.3 449.9 83.7 451.5 90.2C452.1 92.6 449.6 99.1 445.1 106.9C443.0 110.5 443.3 113.0 445.9 113.0C451.0 113.0 458.0 102.8 471.1 76.5C479.0 60.5 481.4 56.6 486.2 51.8C496.1 41.9 505.5 39.1 509.9 44.6C511.1 46.1 512.0 48.1 512.0 49.0C512.0 52.7 508.6 58.5 503.3 64.2C497.8 69.9 497.7 70.0 500.5 70.0C512.6 70.0 517.1 81.8 507.9 89.2C505.5 91.1 502.8 92.2 499.4 92.6C494.7 93.2 494.3 93.5 492.7 97.4C489.7 104.8 490.9 112.0 495.3 112.0C497.7 112.0 498.7 110.7 503.2 102.0C506.5 95.5 513.9 87.7 519.9 84.4C525.1 81.4 530.1 81.4 535.0 84.1L538.8 86.3L541.8 84.1C543.7 82.8 546.3 82.0 548.9 82.0C555.0 82.0 555.2 84.1 549.6 89.8C544.3 95.2 542.2 98.7 541.4 104.0C540.7 108.5 542.0 109.7 545.9 108.0C549.9 106.4 553.9 100.7 559.6 89.0C561.0 86.0 564.0 79.7 566.3 75.0C574.2 58.3 583.3 47.0 592.2 42.4C598.2 39.3 602.1 39.3 605.7 42.4C608.1 44.5 608.5 45.6 608.5 49.8C608.5 53.8 607.9 55.7 605.5 59.2C601.5 64.8 592.0 72.5 584.6 76.1C578.3 79.1 576.0 82.1 567.2 98.6C562.6 107.3 563.1 112.0 568.6 112.0C571.1 112.0 573.7 108.9 578.5 100.6C585.0 89.1 598.7 78.5 608.4 77.4C613.8 76.7 614.0 76.8 615.0 79.6L616.1 82.5L617.9 80.2C619.4 78.1 620.1 77.9 624.8 78.6C627.7 79.0 630.3 79.6 630.6 80.1C630.9 80.6 629.6 83.5 627.9 86.7C626.1 89.9 623.4 95.1 621.8 98.2C616.2 109.0 619.9 113.1 629.9 106.9C632.7 105.1 635.3 104.0 635.7 104.3C636.4 105.0 632.2 110.8 628.2 114.6C624.6 118.0 616.3 122.0 612.7 122.0C611.1 122.0 608.6 121.2 607.2 120.2C605.7 119.2 604.0 118.1 603.4 117.7C602.8 117.4 600.1 118.3 597.4 119.7C593.7 121.6 590.9 122.3 585.8 122.4C579.8 122.5 578.9 122.2 576.3 119.8L573.4 117.0L568.5 119.6C565.7 121.0 561.0 122.4 557.9 122.7C552.3 123.3 550.5 122.5 548.2 118.4C547.4 117.0 546.6 117.2 542.0 119.4C534.7 122.9 528.4 123.1 526.0 119.9L524.2 117.5L520.0 119.8C514.5 122.7 507.2 122.8 504.2 120.0C503.0 118.9 501.9 118.0 501.6 118.0C501.3 118.0 499.0 119.3 496.3 121.0C489.7 125.1 483.4 125.9 479.7 123.0ZM527.6 107.0C529.7 105.2 533.9 97.1 534.2 94.3C534.6 90.8 531.9 89.2 528.6 91.0C523.7 93.6 519.9 97.5 518.5 101.5C516.6 107.1 518.0 109.4 522.7 108.7C524.6 108.4 526.8 107.6 527.6 107.0ZM599.3 106.8C603.4 104.6 613.7 89.3 612.1 87.7C609.5 85.1 596.6 92.7 592.6 99.2C591.0 101.9 590.5 106.1 591.7 107.3C592.7 108.4 596.9 108.1 599.3 106.8ZM391.7 94.8C393.7 93.2 391.7 91.6 388.6 92.4C385.7 93.1 383.0 95.6 383.0 97.6C383.0 98.8 383.5 98.8 386.7 97.5C388.7 96.6 391.0 95.4 391.7 94.8ZM493.4 65.4C498.5 60.2 500.6 53.9 496.2 56.6C494.3 57.8 487.0 67.8 487.0 69.2C487.0 70.5 490.2 68.6 493.4 65.4ZM587.0 65.4C596.1 59.3 602.9 49.0 597.9 49.0C596.2 49.0 587.0 59.1 584.9 63.2C582.8 67.4 583.3 67.9 587.0 65.4Z"/></svg></span>
+ <span>© 2026 TOZ Penkala International d.o.o. Sadržaj je preuzet s postojećeg weba toz-penkala.hr.</span>
+ <span>Prijedlog dizajna: <a href="https://angelyze.org" style="color:#fff">Angelyze</a></span>
+</div></footer>
+<script>
+(()=>{const b=document.querySelector('[data-menu-btn]'),m=document.querySelector('[data-menu]');
+if(b&&m){b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));m.classList.toggle('open',!o)});
+m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{b.setAttribute('aria-expanded','false');m.classList.remove('open')}))}
+document.querySelectorAll('form[data-demo]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const n=f.querySelector('.demo-note');if(n){n.classList.add('on');n.focus&&n.setAttribute('tabindex','-1');n.focus()}}));
+})();
+</script>
 </body>
 </html>
