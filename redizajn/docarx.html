@@ -72,23 +72,19 @@ nav.main a:hover{color:var(--blue-d)}
 
 /* scan illustration */
 .scene{position:relative;height:500px}
-.boxes{position:absolute;left:-36px;bottom:6px;display:grid;grid-template-columns:repeat(2,116px);gap:10px}
-.boxx{height:94px;background:linear-gradient(180deg,var(--box) 0 82%,var(--box-d) 82%);border-radius:4px;position:relative;box-shadow:inset 0 -2px 0 rgba(0,0,0,.08)}
-.boxx::before{content:"";position:absolute;left:50%;top:12px;width:22px;height:8px;margin-left:-11px;border-radius:5px;background:rgba(0,0,0,.18)}
-.boxx span{position:absolute;left:10px;right:10px;bottom:20px;background:#fff;border-radius:2px;font:600 10.5px/1.25 var(--f);padding:4px 6px;color:var(--navy)}
-.boxx span small{display:block;font-weight:500;color:var(--muted);font-size:9.5px}
-.sheet{position:absolute;right:0;top:0;width:270px;height:370px;background:#fff;border-radius:6px;box-shadow:0 30px 60px -20px rgba(11,47,87,.35),0 0 0 1px var(--line);padding:26px 24px;overflow:hidden}
+.scene .ph{position:absolute;inset:0 0 0 40px;width:calc(100% - 40px);height:100%;object-fit:cover;border-radius:18px;box-shadow:0 40px 80px -40px rgba(11,47,87,.5)}
+.sheet{position:absolute;left:0;bottom:-34px;width:190px;height:250px;background:#fff;border-radius:6px;box-shadow:0 30px 60px -20px rgba(11,47,87,.35),0 0 0 1px var(--line);padding:20px 18px;overflow:hidden}
 .sheet i{display:block;height:7px;border-radius:4px;background:#e4e9ef;margin:0 0 11px}
 .sheet i.h{height:12px;width:58%;background:var(--navy);opacity:.85;margin-bottom:20px}
 .sheet i:nth-child(4n){width:82%}.sheet i:nth-child(5n){width:66%}
-.sheet .stamp{position:absolute;left:22px;bottom:26px;width:74px;height:74px;border:2px solid rgba(0,144,208,.5);border-radius:50%;display:grid;place-items:center;font:700 11px/1.2 var(--f);color:rgba(0,144,208,.75);text-align:center;transform:rotate(-12deg)}
+.sheet .stamp{position:absolute;right:16px;bottom:18px;width:62px;height:62px;font-size:9.5px;border:2px solid rgba(0,144,208,.5);border-radius:50%;display:grid;place-items:center;font:700 11px/1.2 var(--f);color:rgba(0,144,208,.75);text-align:center;transform:rotate(-12deg)}
 .beam{position:absolute;left:-10%;right:-10%;height:60px;top:-60px;background:linear-gradient(180deg,rgba(0,144,208,0),rgba(0,144,208,.22) 70%,rgba(0,144,208,.95) 96%,rgba(0,144,208,0));animation:scan 4.8s cubic-bezier(.5,0,.5,1) 0.6s infinite}
 @keyframes scan{0%{top:-60px}55%{top:100%}100%{top:100%}}
 .chip{position:absolute;background:#fff;border-radius:10px;padding:10px 14px;box-shadow:0 18px 40px -16px rgba(11,47,87,.35),0 0 0 1px var(--line);font-size:13.5px;font-weight:600;color:var(--navy);display:flex;align-items:center;gap:10px}
 .chip b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:7px;background:var(--navy);color:#fff;font-size:10.5px;letter-spacing:.02em}
 .chip small{display:block;font-weight:500;color:var(--muted);font-size:12px}
-.c1{right:-40px;top:64px}.c2{right:-40px;top:252px}.c2 b{background:var(--green)}
-.c3{left:150px;top:26px}.c3 b{background:var(--blue)}
+.c1{right:-24px;top:40px}.c2{right:-24px;bottom:40px}.c2 b{background:var(--green)}
+.c3{left:0;top:56px}.c3 b{background:var(--blue)}
 @media (prefers-reduced-motion:reduce){.beam{animation:none;top:46%}}
 
 /* facts strip */
@@ -119,6 +115,7 @@ section{padding:clamp(72px,9vw,120px) 0}
 .ticks li::before{content:"";position:absolute;left:4px;top:17px;width:14px;height:8px;border-left:2.5px solid var(--blue);border-bottom:2.5px solid var(--blue);transform:rotate(-45deg)}
 .panel.online .ticks li::before{border-color:var(--green)}
 .spec{background:var(--paper);border-radius:12px;padding:24px;align-self:start}
+.side{align-self:start;display:grid;gap:16px}.side img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block}
 .spec dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:12px 18px;font-size:15px}
 .spec dt{color:var(--muted)}.spec dd{margin:0;font-weight:600;color:var(--navy)}
 
@@ -135,6 +132,7 @@ section{padding:clamp(72px,9vw,120px) 0}
 .calc{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
 .calc-in,.calc-out{border-radius:16px;padding:34px}
 .calc-in{background:var(--paper)}
+.calc-ph{width:100%;height:150px;object-fit:cover;border-radius:10px;display:block;margin:0 0 24px}
 .calc-in label{display:block;font-weight:600;color:var(--navy);margin-bottom:14px}
 .calc-in output{display:block;font-size:56px;font-weight:750;font-stretch:120%;color:var(--navy);line-height:1;margin:6px 0 4px}
 .calc-in input[type=range]{width:100%;accent-color:var(--blue);margin:16px 0 6px}
@@ -199,10 +197,9 @@ footer a{color:#fff}
 }
 @media (max-width:600px){
  body{font-size:16px}.wrap{padding:0 20px}
- .scene{height:360px;transform:scale(.86);transform-origin:top center;margin-bottom:-50px}
- .sheet{right:14px;width:220px;height:300px}
+ .scene{height:320px;margin-bottom:30px}.scene .ph{left:20px;width:calc(100% - 20px)}
+ .sheet{width:130px;height:172px;padding:14px 12px;bottom:-26px}.sheet i{height:5px;margin-bottom:8px}.sheet .stamp{width:46px;height:46px;font-size:7.5px}.c1,.c2{right:-8px}.c3{top:20px}
  .c1{right:-10px}.c2{right:-10px;top:220px}.c3{left:60px}
- .boxes{left:0;grid-template-columns:repeat(2,100px)}.boxx{height:80px}
  .facts{grid-template-columns:1fr}.facts div{border-right:0;border-bottom:1px solid var(--line)}
  .steps{grid-template-columns:1fr}
  .tabs{padding-left:0}
@@ -242,19 +239,12 @@ footer a{color:#fff}
   </div>
   <p class="free"><b>Probno skeniranje je besplatno.</b> Pošaljite nam nacrte, oštećene dokumente ili hrpu papira, a mi vam vraćamo uzorak, po želji i indeksiran.</p>
  </div>
- <div class="scene" aria-hidden="true">
-  <div class="boxes">
-   <div class="boxx"><span>Ulazni računi<small>2015 – 2018</small></span></div>
-   <div class="boxx"><span>Plaće<small>trajno</small></span></div>
-   <div class="boxx"><span>Ugovori<small>A – K</small></span></div>
-   <div class="boxx"><span>Glavna knjiga<small>2016 – 2021</small></span></div>
-   <div class="boxx"><span>Nacrti<small>A3 i veći</small></span></div>
-   <div class="boxx"><span>Personalni<small>dosjei</small></span></div>
-  </div>
-  <div class="sheet"><i class="h"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><div class="stamp">ARHIVIRANO</div><div class="beam"></div></div>
-  <div class="chip c3"><b>A4</b><span>Skeniranje<small>do 600 dpi</small></span></div>
-  <div class="chip c1"><b>PDF</b><span>Prepoznat tekst<small>OCR pretraživanje</small></span></div>
-  <div class="chip c2"><b>24/7</b><span>DocArx.Online<small>pristup od bilo kuda</small></span></div>
+ <div class="scene">
+  <img class="ph" src="/redizajn/img/docarx/arhiva-skladiste.webp" width="1200" height="800" alt="Arhivske kutije složene na visokim policama u skladištu">
+  <div class="sheet" aria-hidden="true"><i class="h"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><div class="stamp">ARHIVIRANO</div><div class="beam"></div></div>
+  <div class="chip c3" aria-hidden="true"><b>A4</b><span>Skeniranje<small>do 600 dpi</small></span></div>
+  <div class="chip c1" aria-hidden="true"><b>PDF</b><span>Prepoznat tekst<small>OCR pretraživanje</small></span></div>
+  <div class="chip c2" aria-hidden="true"><b>24/7</b><span>DocArx.Online<small>pristup od bilo kuda</small></span></div>
  </div>
 </div></section>
 
@@ -278,12 +268,12 @@ footer a{color:#fff}
   <div class="panel" role="tabpanel" id="p-pohrana" aria-labelledby="t-pohrana">
    <div><h3>Oslobodite ured od registratora</h3><p>Arhiva vam zauzima dragocjen prostor i nije zaštićena od poplave, požara ili neovlaštenog pristupa? Dokumentaciju čuvamo u prostorima izgrađenima upravo za arhivsku građu, a trošak je značajno niži nego čuvanje u uredu.</p>
    <ul class="ticks"><li>Kontrolirana temperatura, vlažnost i svjetlost</li><li>Kompletan sustav tehničke zaštite i stalni video nadzor</li><li>Djelatnici osposobljeni za rukovanje arhivskom građom</li><li>Brži pristup dokumentaciji kad vam zatreba</li></ul></div>
-   <div class="spec"><dl><dt>Preuzimanje</dt><dd>na vašoj lokaciji</dd><dt>Arhivska kutija</dt><dd>tip B, 330 × 300 × 470 mm</dd><dt>Stane u kutiju</dt><dd>5 do 9 registratora</dd><dt>Lokacije</dt><dd>Zagreb, Osijek, Rijeka, Split</dd></dl></div>
+   <div class="side"><img src="/redizajn/img/docarx/pomicne-police.webp" width="640" height="480" alt="Pomične arhivske police s numeriranim regalima" loading="lazy"><div class="spec"><dl><dt>Preuzimanje</dt><dd>na vašoj lokaciji</dd><dt>Arhivska kutija</dt><dd>tip B, 330 × 300 × 470 mm</dd><dt>Stane u kutiju</dt><dd>5 do 9 registratora</dd><dt>Lokacije</dt><dd>Zagreb, Osijek, Rijeka, Split</dd></dl></div></div>
   </div>
   <div class="panel" role="tabpanel" id="p-dig" aria-labelledby="t-dig" hidden>
    <div><h3>Papir u digitalni oblik</h3><p>Skeniramo sve veličine dokumenata, od posjetnica do A3, a veće formate rješavamo prema zahtjevu. Isporuka kako vam odgovara: na elektroničkom mediju, u bazi podataka, ECM/DMS sustavu ili izravno u DocArx.Online.</p>
    <ul class="ticks"><li>Brzo pretraživanje i OCR raspoznavanje znakova</li><li>Poboljšanje čitljivosti starih dokumenata</li><li>Kopije bez gubitka kvalitete, koliko god ih trebate</li></ul></div>
-   <div class="spec"><dl><dt>Formati</dt><dd>TIFF, JPEG, PDF</dd><dt>Rezolucija</dt><dd>do 600 dpi</dd><dt>Boja</dt><dd>u boji ili crno-bijelo</dd><dt>Veličine</dt><dd>od posjetnice do A3</dd></dl></div>
+   <div class="side"><img src="/redizajn/img/docarx/skeniranje.webp" width="640" height="480" alt="Skeniranje dokumenta na uredskom skeneru" loading="lazy"><div class="spec"><dl><dt>Formati</dt><dd>TIFF, JPEG, PDF</dd><dt>Rezolucija</dt><dd>do 600 dpi</dd><dt>Boja</dt><dd>u boji ili crno-bijelo</dd><dt>Veličine</dt><dd>od posjetnice do A3</dd></dl></div></div>
   </div>
   <div class="panel" role="tabpanel" id="p-mikro" aria-labelledby="t-mikro" hidden>
    <div><h3>Mikrofilm za dokumente koji moraju trajati</h3><p>Analogni snimak koji se uz propisanu mikroklimu čuva više od sto godina, a po potrebi kvalitetno prelazi u digitalni oblik.</p>
@@ -315,6 +305,7 @@ footer a{color:#fff}
  <p class="intro">Pomaknite klizač na broj registratora i odmah vidite koliko arhivskih kutija trebate i koji paket vam odgovara.</p>
  <div class="calc" id="kalkulator">
   <div class="calc-in">
+   <img class="calc-ph" src="/redizajn/img/docarx/registratori.webp" width="640" height="480" alt="Registratori na polici" loading="lazy">
    <label for="reg">Broj registratora u uredu</label>
    <output id="regOut" for="reg">90</output>
    <input type="range" id="reg" min="10" max="600" step="10" value="90" aria-describedby="regHelp">
@@ -376,7 +367,7 @@ footer a{color:#fff}
 </div></section>
 </main>
 
-<footer><div class="wrap"><span class="wordmark">DOCAR<span>X</span></span><span>© 2026 DocArx d.o.o., Velika Gorica. Sadržaj je preuzet s postojećeg weba docarx.hr.</span><span>Prijedlog dizajna: <a href="https://angelyze.org">Angelyze</a></span></div></footer>
+<footer><div class="wrap"><span class="wordmark">DOCAR<span>X</span></span><span>© 2026 DocArx d.o.o., Velika Gorica. Sadržaj je preuzet s postojećeg weba docarx.hr, fotografije su ilustrativne.</span><span>Prijedlog dizajna: <a href="https://angelyze.org">Angelyze</a></span></div></footer>
 <script>
 (()=>{const tabs=[...document.querySelectorAll('[role=tab]')];
 function sel(t){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on})}

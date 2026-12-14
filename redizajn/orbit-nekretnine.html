@@ -61,21 +61,16 @@ nav.main a:hover{color:var(--plum)}
 .menu-btn{display:none;margin-left:auto;background:none;border:1.5px solid var(--plum);border-radius:999px;padding:9px 16px;font:500 15px var(--f);color:var(--plum)}
 
 /* hero at dusk */
-.hero{background:radial-gradient(120% 90% at 80% 0%,#4a2052 0%,var(--night) 55%,#1a0b1e 100%);color:#efe7f1;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.12fr .88fr;gap:40px;align-items:end;min-height:620px;padding-top:70px}
+.hero{background:var(--night);color:#efe7f1;position:relative;overflow:hidden;isolation:isolate}
+.hero-photo{position:absolute;inset:0;z-index:-2;background:url(/redizajn/img/orbit-nekretnine/zagreb-noc.webp) center 62%/cover}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(37,16,42,.94) 0%,rgba(37,16,42,.78) 38%,rgba(37,16,42,.2) 75%,rgba(37,16,42,.1) 100%),linear-gradient(0deg,rgba(37,16,42,.75) 0%,rgba(37,16,42,0) 40%)}
+@media (prefers-reduced-motion:no-preference){.hero-photo{animation:drift 26s ease-out both}@keyframes drift{from{transform:scale(1.08)}to{transform:scale(1)}}}
+.hero .credit{position:absolute;right:20px;bottom:104px;font-size:12px;color:rgba(255,255,255,.6)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,640px);align-items:end;min-height:660px;padding-top:70px}
 .hero-copy{padding-bottom:150px}
 .hero h1{font-weight:400;font-size:clamp(38px,4.4vw,60px);line-height:1.04;letter-spacing:-.015em;margin:0 0 24px;color:#fff}
 .hero .lead{font-size:clamp(17px,1.4vw,19.5px);color:#d7c9db;max-width:32em;margin:0 0 32px;font-weight:300}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
-.city{position:relative;height:560px;align-self:end}
-.tower{position:absolute;bottom:0;display:grid;gap:7px;padding:14px;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));transform-origin:bottom}
-.tower i{display:block;width:100%;aspect-ratio:1;background:rgba(167,178,180,.16);border-radius:1px;transition:background 1.2s ease,box-shadow 1.2s ease}
-.tower.p i{background:rgba(160,70,160,.28)}
-.tower i.on{background:var(--light);box-shadow:0 0 14px rgba(255,217,142,.55)}
-.t1{left:4%;width:34%;grid-template-columns:repeat(5,1fr);transform:skewY(8deg);}
-.t2{left:40%;width:36%;grid-template-columns:repeat(5,1fr);transform:skewY(-8deg)}
-.t3{right:0;width:22%;grid-template-columns:repeat(3,1fr);opacity:.7}
-@media (prefers-reduced-motion:reduce){.tower i{transition:none}}
 
 /* search */
 .search{position:relative;z-index:5;margin-top:-92px}
@@ -102,7 +97,8 @@ section{padding:clamp(72px,9vw,120px) 0}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .card{border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--line);display:flex;flex-direction:column}
 .facade{position:relative;aspect-ratio:16/10;background:#eee}
-.facade svg{position:absolute;inset:0;width:100%;height:100%}
+.facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .facade img{transform:scale(1.03)}
 .district{position:absolute;left:14px;top:14px;z-index:2;background:rgba(255,255,255,.92);color:var(--night);font-weight:500;font-size:13.5px;padding:5px 12px;border-radius:99px}
 .card-b{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
 .card h3{font-weight:500;font-size:19px;line-height:1.3;margin:0 0 6px;color:var(--night)}
@@ -128,6 +124,8 @@ section{padding:clamp(72px,9vw,120px) 0}
 .services{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
 .services li{padding:15px 0 15px 26px;border-bottom:1px solid var(--line);position:relative}
 .services li::before{content:"";position:absolute;left:0;top:23px;width:9px;height:9px;background:var(--plum);border-radius:1px}
+
+.cityimg{margin:0 0 30px}.cityimg img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:18px;display:block}.cityimg figcaption{font-size:12.5px;color:var(--muted);margin-top:8px}
 
 /* seller process */
 .sell .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
@@ -172,8 +170,9 @@ footer a{color:#fff}
  nav.main.open a{display:block;padding:14px 0;font-size:18px;border-bottom:1px solid #f0ecf2}
  .hero .wrap{grid-template-columns:1fr;min-height:0}
  .hero-copy{padding-bottom:0}
- .city{height:300px;margin:36px -28px 0;overflow:hidden}
- .t1,.t2{width:40%}
+ .hero .wrap{min-height:560px}
+ .hero::before{background:linear-gradient(0deg,rgba(37,16,42,.95) 0%,rgba(37,16,42,.75) 55%,rgba(37,16,42,.35) 100%)}
+ .hero .credit{bottom:64px}
  .fields{grid-template-columns:1fr 1fr}
  .fields .btn{grid-column:span 2}
  .grid{grid-template-columns:1fr 1fr}
@@ -183,7 +182,8 @@ footer a{color:#fff}
 }
 @media (max-width:620px){
  body{font-size:16px}.wrap{padding:0 20px}
- .city{height:240px;margin:0 -20px}
+ .hero-copy{padding-bottom:90px}
+ .hero .credit{right:auto;left:20px;bottom:56px}
  .search{margin-top:-50px}
  .search form{padding:18px}
  .seg{display:flex;width:100%}.seg label{flex:1}.seg span{text-align:center;padding:9px 8px}
@@ -212,18 +212,13 @@ footer a{color:#fff}
 </div></header>
 
 <main id="sadrzaj">
-<section class="hero" aria-labelledby="h1" style="padding:0"><div class="wrap">
+<section class="hero" aria-labelledby="h1" style="padding:0"><div class="hero-photo" role="img" aria-label="Zagreb u sumrak, pogled na Donji grad i HNK"></div><div class="wrap">
  <div class="hero-copy">
   <h1 id="h1">Nekretnine u Zagrebu, s pravnom sigurnošću od prvog razgovora</h1>
   <p class="lead">Agencija ORBIT od 2000. vodi kupce i prodavatelje kroz cijelu kupoprodaju, od procjene cijene do ugovora, zemljišnih knjiga i primopredaje ključeva.</p>
   <div class="cta"><a class="btn btn-light" href="#ponuda">Pogledajte ponudu</a><a class="btn btn-ghost" href="#prodajete">Prodajem nekretninu</a></div>
  </div>
- <div class="city" aria-hidden="true">
-  <div class="tower p t1" data-n="60"></div>
-  <div class="tower t2" data-n="70"></div>
-  <div class="tower t3" data-n="27"></div>
- </div>
-</div></section>
+</div><span class="credit">Zagreb u sumrak · ilustrativna fotografija</span></section>
 
 <div class="search wrap">
  <form id="trazi" aria-label="Pretraga nekretnina">
@@ -245,7 +240,7 @@ footer a{color:#fff}
  <div class="head"><div><h2 class="h2" id="h-ponuda">Izdvajamo iz ponude</h2><p class="intro">Stanovi, kuće i vile koje trenutno prodajemo u Zagrebu.</p></div><a class="btn btn-line" href="#kontakt">Cijela ponuda</a></div>
  <div class="grid">
  <article class="card">
-  <div class="facade" data-seed="3" role="img" aria-label="Ilustracija pročelja, Centar"><span class="district">Centar</span></div>
+  <div class="facade"><img src="/redizajn/img/orbit-nekretnine/stan-palmoticeva.webp" width="640" height="480" alt="Ilustrativna fotografija interijera" loading="lazy"><span class="district">Centar</span></div>
   <div class="card-b">
    <h3>Palmotićeva, dvoetažni stan s pogledom na Katedralu</h3>
    <p class="x">2 parkirna mjesta, zgrada iz 1910.</p>
@@ -253,7 +248,7 @@ footer a{color:#fff}
    <p class="price"><b>270.000 €</b><span>2.250 €/m²</span></p>
   </div>
  </article><article class="card">
-  <div class="facade" data-seed="7" role="img" aria-label="Ilustracija pročelja, Gornji grad"><span class="district">Gornji grad</span></div>
+  <div class="facade"><img src="/redizajn/img/orbit-nekretnine/stan-radiceva.webp" width="640" height="480" alt="Ilustrativna fotografija interijera" loading="lazy"><span class="district">Gornji grad</span></div>
   <div class="card-b">
    <h3>Radićeva, adaptirani dvosoban stan</h3>
    <p class="x">Raritet u starom gradu</p>
@@ -261,7 +256,7 @@ footer a{color:#fff}
    <p class="price"><b>330.000 €</b><span>3.173 €/m²</span></p>
   </div>
  </article><article class="card">
-  <div class="facade" data-seed="11" role="img" aria-label="Ilustracija pročelja, Centar"><span class="district">Centar</span></div>
+  <div class="facade"><img src="/redizajn/img/orbit-nekretnine/stan-mesnicka.webp" width="640" height="480" alt="Ilustrativna fotografija interijera" loading="lazy"><span class="district">Centar</span></div>
   <div class="card-b">
    <h3>Mesnička, građanski stan</h3>
    <p class="x">Prilika u srcu grada</p>
@@ -269,7 +264,7 @@ footer a{color:#fff}
    <p class="price"><b>220.000 €</b><span>2.000 €/m²</span></p>
   </div>
  </article><article class="card">
-  <div class="facade" data-seed="5" role="img" aria-label="Ilustracija pročelja, Medveščak"><span class="district">Medveščak</span></div>
+  <div class="facade"><img src="/redizajn/img/orbit-nekretnine/stan-nodilova.webp" width="640" height="480" alt="Ilustrativna fotografija interijera" loading="lazy"><span class="district">Medveščak</span></div>
   <div class="card-b">
    <h3>Nodilova, trosoban stan na 2. katu</h3>
    <p class="x">2 lođe, parking u dvorištu</p>
@@ -277,7 +272,7 @@ footer a{color:#fff}
    <p class="price"><b>130.000 €</b><span>1.784 €/m²</span></p>
   </div>
  </article><article class="card">
-  <div class="facade" data-seed="9" role="img" aria-label="Ilustracija pročelja, Črnomerec"><span class="district">Črnomerec</span></div>
+  <div class="facade"><img src="/redizajn/img/orbit-nekretnine/stan-szaba.webp" width="640" height="480" alt="Ilustrativna fotografija interijera" loading="lazy"><span class="district">Črnomerec</span></div>
   <div class="card-b">
    <h3>Odvojak Gjure Szaba, moderan stan s garažom</h3>
    <p class="x">Uz okretište tramvaja</p>
@@ -285,7 +280,7 @@ footer a{color:#fff}
    <p class="price"><b>150.000 €</b><span>2.308 €/m²</span></p>
   </div>
  </article><article class="card">
-  <div class="facade" data-seed="13" role="img" aria-label="Ilustracija pročelja, Vinogradska"><span class="district">Vinogradska</span></div>
+  <div class="facade"><img src="/redizajn/img/orbit-nekretnine/vila-vinogradska.webp" width="640" height="480" alt="Ilustrativna fotografija interijera" loading="lazy"><span class="district">Vinogradska</span></div>
   <div class="card-b">
    <h3>Stara vila s okućnicom od 775 m²</h3>
    <p class="x">Raritet, ekskluzivno kod nas</p>
@@ -294,7 +289,7 @@ footer a{color:#fff}
   </div>
  </article>
  </div>
- <p class="note">Oglasi su preuzeti s vašeg postojećeg weba. U pravoj verziji ponuda se učitava iz vaše baze, s fotografijama, a ilustracije pročelja služe samo za prijedlog.</p>
+ <p class="note">Oglasi i cijene preuzeti su s vašeg postojećeg weba. Fotografije su ilustrativne: u pravoj verziji ponuda se učitava iz vaše baze, s fotografijama vaših nekretnina.</p>
 </div></section>
 
 <section class="why" id="usluge" aria-labelledby="h-why"><div class="wrap">
@@ -309,6 +304,7 @@ footer a{color:#fff}
   </div>
  </div>
  <div>
+  <figure class="cityimg"><img src="/redizajn/img/orbit-nekretnine/gornji-grad.webp" width="800" height="600" alt="Gornji grad u Zagrebu, crkva sv. Marka iz zraka" loading="lazy"><figcaption>Zagreb, Gornji grad · ilustrativna fotografija</figcaption></figure>
   <p class="intro" style="margin-bottom:22px">Uz odvjetnički ured, arhitekte i dizajnere sve rješavamo na jednom mjestu. Ovrhe, sporovi i loše provedene ostavine nisu nam zapreka za prodaju.</p>
   <ul class="services">
    <li>Posredovanje u kupnji i prodaji</li><li>Najam i zakup nekretnina</li><li>Rješavanje imovinsko-pravnih odnosa</li><li>Povezivanje zemljišne knjige i knjige položenih ugovora</li><li>Etažiranje i parcelacije</li><li>Legalizacije</li><li>Dizajn i uređenje interijera</li><li>Adaptacije</li>
@@ -355,27 +351,10 @@ footer a{color:#fff}
  <div><h3>Telefon</h3><p><a href="tel:+38513704386">+385 1 3704 386</a></p><p><a href="tel:+385959107777">+385 95 910 77 77</a></p><p style="margin-top:14px"><a href="https://www.facebook.com/ORBITnekretnine" rel="noopener">Facebook</a> · <a href="http://www.linkedin.com/company/orbit-nekretnine" rel="noopener">LinkedIn</a></p></div>
 </div></section>
 </main>
-<footer><div class="wrap"><span>© 2026 ORBIT nekretnine d.o.o. Sadržaj je preuzet s postojećeg weba orbit-nekretnine.hr.</span><span>Prijedlog dizajna: <a href="https://angelyze.org">Angelyze</a></span></div></footer>
+<footer><div class="wrap"><span>© 2026 ORBIT nekretnine d.o.o. Sadržaj je preuzet s postojećeg weba orbit-nekretnine.hr, fotografije su ilustrativne.</span><span>Prijedlog dizajna: <a href="https://angelyze.org">Angelyze</a></span></div></footer>
 <script>
 (()=>{
-// windows lighting up at dusk: one sequence on load, then an occasional window
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-document.querySelectorAll('.tower').forEach(t=>{const n=+t.dataset.n;for(let i=0;i<n;i++)t.appendChild(document.createElement('i'))});
-const all=[...document.querySelectorAll('.tower i')];
-let s=7;const rnd=()=>(s=(s*9301+49297)%233280)/233280;
-const target=all.filter(()=>rnd()<.3);
-if(reduce){target.forEach(w=>w.classList.add('on'))}
-else{target.forEach((w,i)=>setTimeout(()=>w.classList.add('on'),400+i*55));
- setInterval(()=>{const w=all[Math.floor(Math.random()*all.length)];w.classList.toggle('on')},2600)}
-// listing facades (illustrations, deterministic per listing)
-const pal=[['#efe9f1','#d9cfe0','#6b1f6b'],['#f1eee9','#ddd2c4','#8a5a3c'],['#eaeef0','#cfd8dc','#4f5d66'],['#f3ece6','#e2cfbf','#7b3f3f']];
-document.querySelectorAll('.facade').forEach(f=>{let x=+f.dataset.seed;const r=()=>(x=(x*16807)%2147483647)/2147483647;
- const p=pal[Math.floor(r()*pal.length)],cols=3+Math.floor(r()*4),rows=3+Math.floor(r()*3),W=320,H=200,bw=150+r()*80,bx=(W-bw)/2,bh=110+r()*60,by=H-bh;
- let g=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg"><rect width="${W}" height="${H}" fill="${p[0]}"/>`;
- g+=`<rect x="${bx-30}" y="${by+24}" width="${bw+60}" height="${bh}" fill="${p[1]}" opacity=".5"/>`;
- g+=`<rect x="${bx}" y="${by}" width="${bw}" height="${bh}" fill="${p[1]}"/><rect x="${bx-4}" y="${by-6}" width="${bw+8}" height="8" fill="${p[2]}" opacity=".85"/>`;
- const gw=bw/cols,gh=(bh-20)/rows;for(let c=0;c<cols;c++)for(let rr=0;rr<rows;rr++){const lit=r()<.18;g+=`<rect x="${bx+c*gw+gw*.28}" y="${by+14+rr*gh+gh*.18}" width="${gw*.44}" height="${gh*.56}" rx="1.5" fill="${lit?'#ffd98e':p[2]}" opacity="${lit?1:.55}"/>`}
- g+=`<rect x="0" y="${H-6}" width="${W}" height="6" fill="${p[2]}" opacity=".25"/></svg>`;f.insertAdjacentHTML('afterbegin',g)});
 // search demo
 const sf=document.getElementById('trazi');if(sf)sf.addEventListener('submit',e=>{e.preventDefault();document.getElementById('ponuda').scrollIntoView({behavior:reduce?'auto':'smooth'})});
 })();
